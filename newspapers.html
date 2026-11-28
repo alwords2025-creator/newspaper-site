@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indian Newspapers | The Daily Wire</title>
+<style>
+:root{--bg:#fbfaf7;--ink:#17181c;--mute:#6b6f7a;--line:#e3e1da;--card:#fff;--acc:#0b57d0}
+@media(prefers-color-scheme:dark){:root{--bg:#121316;--ink:#ecebe6;--mute:#9a9ea8;--line:#2b2d33;--card:#1a1b1f;--acc:#8ab4f8}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:24px 20px}h1{font-size:clamp(30px,6vw,48px);margin:0}
+.muted{color:var(--mute)}a{color:inherit}.top{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap;margin-bottom:22px}
+button,input,select{font:inherit;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{cursor:pointer}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.tabs button.active{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}.card{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:16px}
+.card h3{margin:0 0 5px}.lang{font-size:12px;color:var(--mute)}.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+form{margin:24px 0;padding:18px;border:2px solid var(--line);border-radius:12px;display:grid;gap:10px}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:600px){.row{grid-template-columns:1fr}}
+.hidden{display:none}.back{display:inline-block;margin-bottom:18px}
+</style>
+</head>
+<body><main>
+<div class="top"><div><a class="back" href="index.html">← Back to News</a><h1>Indian Newspapers</h1><p class="muted">English • हिन्दी • मराठी newspapers and links</p></div></div>
+<form id="add">
+<h2>Add newspaper link</h2>
+<div class="row"><input id="name" required placeholder="Newspaper name"><select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option></select></div>
+<input id="url" required type="url" placeholder="https://example.com">
+<div class="actions"><button type="submit">Add Link</button><button type="button" id="clear">Clear my added links</button></div>
+<small class="muted">Added links are saved in this browser. For permanent project-wide links, also add them to the DEFAULT_PAPERS list in this page.</small>
+</form>
+<div class="tabs" id="tabs"></div><div class="grid" id="list"></div>
+</main>
+<script>
+const DEFAULT_PAPERS=[
+{name:"The Times of India",lang:"en",url:"https://timesofindia.indiatimes.com/"},
+{name:"The Hindu",lang:"en",url:"https://www.thehindu.com/"},
+{name:"Hindustan Times",lang:"en",url:"https://www.hindustantimes.com/"},
+{name:"The Indian Express",lang:"en",url:"https://indianexpress.com/"},
+{name:"Dainik Bhaskar",lang:"hi",url:"https://www.bhaskar.com/"},
+{name:"Dainik Jagran",lang:"hi",url:"https://www.jagran.com/"},
+{name:"Amar Ujala",lang:"hi",url:"https://www.amarujala.com/"},
+{name:"Lokmat",lang:"mr",url:"https://www.lokmat.com/"},
+{name:"Loksatta",lang:"mr",url:"https://www.loksatta.com/"},
+{name:"Maharashtra Times",lang:"mr",url:"https://maharashtratimes.com/"}
+];
+let active="all";
+const custom=()=>JSON.parse(localStorage.getItem("newspaperLinks")||"[]");
+function render(){
+ const all=[...DEFAULT_PAPERS,...custom()].filter(x=>active==="all"||x.lang===active);
+ document.getElementById("list").innerHTML=all.map(x=>`<div class="card"><div class="lang">${x.lang==="en"?"English":x.lang==="hi"?"हिन्दी":"मराठी"}</div><h3>${x.name}</h3><a href="${x.url}" target="_blank" rel="noopener noreferrer">${x.url}</a></div>`).join("");
+ document.getElementById("tabs").innerHTML=[["all","All"],["en","English"],["hi","हिन्दी"],["mr","मराठी"]].map(x=>`<button class="${active===x[0]?"active":""}" data-lang="${x[0]}">${x[1]}</button>`).join("");
+}
+document.getElementById("tabs").onclick=e=>{if(e.target.dataset.lang){active=e.target.dataset.lang;render()}};
+document.getElementById("add").onsubmit=e=>{
+ e.preventDefault();const arr=custom();arr.push({name:document.getElementById("name").value.trim(),lang:document.getElementById("lang").value,url:document.getElementById("url").value.trim()});
+ localStorage.setItem("newspaperLinks",JSON.stringify(arr));e.target.reset();render();
+};
+document.getElementById("clear").onclick=()=>{localStorage.removeItem("newspaperLinks");render()};
+render();
+</script>
+</body></html>
