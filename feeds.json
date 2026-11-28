@@ -1,19 +1,24 @@
 {
   "Top": [
-    {"source": "NPR", "url": "https://feeds.npr.org/1001/rss.xml"},
-    {"source": "BBC News", "url": "https://feeds.bbci.co.uk/news/rss.xml"},
-    {"source": "The Guardian", "url": "https://www.theguardian.com/world/rss"}
+    {"source": "BBC News", "url": "https://feeds.bbci.co.uk/news/rss.xml", "language": "en"},
+    {"source": "The Guardian", "url": "https://www.theguardian.com/world/rss", "language": "en"}
   ],
   "India": [
-    {"source": "BBC India", "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml"},
-    {"source": "Times of India", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"}
+    {"source": "BBC India", "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml", "language": "en"},
+    {"source": "Times of India", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", "language": "en"}
   ],
   "Business": [
-    {"source": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
-    {"source": "NPR Business", "url": "https://feeds.npr.org/1006/rss.xml"}
+    {"source": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "language": "en"},
+    {"source": "NPR Business", "url": "https://feeds.npr.org/1006/rss.xml", "language": "en"}
   ],
   "Technology": [
-    {"source": "BBC Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
-    {"source": "NPR Technology", "url": "https://feeds.npr.org/1019/rss.xml"}
+    {"source": "BBC Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "language": "en"},
+    {"source": "NPR Technology", "url": "https://feeds.npr.org/1019/rss.xml", "language": "en"}
+  ],
+  "Hindi": [
+    {"source": "BBC Hindi", "url": "https://feeds.bbci.co.uk/hindi/rss.xml", "language": "hi"}
+  ],
+  "Marathi": [
+    {"source": "BBC Marathi", "url": "https://feeds.bbci.co.uk/marathi/rss.xml", "language": "mr"}
   ]
 }
