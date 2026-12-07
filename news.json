@@ -1,45 +1,455 @@
 {
- "updated": "2026-12-07T03:43:21.314144+00:00",
+ "updated": "2026-12-07T14:39:01.544040+00:00",
  "stories": [
   {
-   "title": "एआई से टूट सकती है एन्क्रिप्शन की सुरक्षा? अमेरिका में पाबंदियों पर विचार पर क्या बोले ऑल्टमैन",
-   "summary": "ओपनएआई के प्रमुख सैम ऑल्टमैन ने कहा है कि अमेरिकी सरकार क्रिप्टोग्राफ़ी से जुड़े एआई कंपनियों के काम की निगरानी करना चाहती है.",
+   "title": "प्रधानमंत्री नरेंद्र मोदी ने इंडिया बिएनाले 2026 का किया उद्घाटन, 21 मार्च तक चलेगी प्रदर्शनी",
+   "summary": "बिएनाले 2026 के तहत लाल क़िले की ब्रिटिश कालीन बैरक में जनजातीय कला से प्रेरित पेंटिंग्स और पुराना क़िला के खुले मैदानों में मूर्तिकला से जुड़ी कलाकृतियां प्रदर्शित की गई हैं.",
    "link": "https://www.bbc.co.uk/hindi/live/cqe854g3xxl7t?at_medium=RSS&at_campaign=rss",
    "source": "BBC Hindi",
    "category": "Hindi",
    "language": "hi",
-   "published": "2026-12-07T03:43:21.032041+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6653/live/acc8c250-f1ec-11f1-8a6a-99a06e0f920d.jpg"
+   "published": "2026-12-07T14:39:01.221609+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bdb1/live/f076f150-f248-11f1-9dd6-fbf6818d6ef3.png"
   },
   {
-   "title": "Illinois woman ordered to repay ex-husband $285,950 after entering civil union",
-   "summary": "Angela Masouridis, formerly known as Angela Pearson, has been directed by the appeals court to reimburse her ex-husband a total of $285,950. This repayment comes after her civil union dissolved, which resulted in the...",
-   "link": "https://timesofindia.indiatimes.com/world/us/an-illinois-woman-received-4300-a-month-after-her-divorce-in-2016-but-entered-a-civil-union-three-years-later-appeals-judges-have-upheld-an-order-requiring-her-to-repay-her-former-husband-285950/articleshow/136497887.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-07T03:31:00+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136497949,imgsize-826056.cms"
-  },
-  {
-   "title": "Texas man donates blood 803 times, reaches 100 gallons in 25 years",
-   "summary": "Gary Asbury’s inspirational journey as a blood donor began in 2001, amassing over 800 donations that amount to more than 100 gallons of blood products. His selfless contributions are crucial in saving lives, providing...",
-   "link": "https://timesofindia.indiatimes.com/world/us/in-2001-a-texas-man-made-his-first-blood-donation-more-than-25-years-later-gary-asbury-has-donated-blood-products-803-times-reaching-100-gallons-with-the-potential-to-help-as-many-as-2409-people/articleshow/136503814.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-07T03:31:00+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136504243,imgsize-1560093.cms"
-  },
-  {
-   "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
-   "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
-   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "title": "UK will continue to 'stand with Ukraine', PM says as he meets Zelensky in London",
+   "summary": "The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "category": "Top",
    "language": "en",
-   "published": "2026-12-07T03:29:55+00:00",
+   "published": "2026-12-07T14:21:03+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce64/live/30c04180-f244-11f1-9dd6-fbf6818d6ef3.jpg"
+  },
+  {
+   "title": "Former CEO of whiskey empire once valued at $1.1 billion detained in Texas amid FBI probe",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/world/us/former-ceo-of-whiskey-empire-once-valued-at-1-1-billion-detained-in-texas-amid-fbi-probe/articleshow/136532087.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T14:13:02+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136532608,imgsize-38133.cms"
+  },
+  {
+   "title": "India moves closer to 5th-gen jet, 5 prototypes to be built in next few years",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/defence/news/bharat-forge-led-consortium-wins-rs-15000-crore-project-to-build-indias-fifth-gen-fighter-jet/articleshow/136532361.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T14:06:59+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136532424,imgsize-1523889.cms"
+  },
+  {
+   "title": "As regulator investigates, who's in the Man City 'circle of trust'?",
+   "summary": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T13:57:30+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3184/live/752dbdc0-f230-11f1-9783-c7064e7ae82a.jpg"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi's pocket money: Father makes big revelation about 15-year-old",
+   "summary": "Vaibhav Sooryavanshi's rising popularity has not changed the way he is treated at home. His father said the youngster is still scolded whenever he makes a mistake, just like any other child. Sanjeev believes his son...",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-sooryavanshis-pocket-money-father-makes-big-revelation-about-15-year-old/articleshow/136531791.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T13:56:34+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136532092,imgsize-124846.cms"
+  },
+  {
+   "title": "Accenture fires Americas CEO; read company's full statement",
+   "summary": "Accenture has fired its Americas CEO John Walsh after an independent review found policy violations. The termination resulted from his undisclosed personal relationship with an employee, as stated by the company....",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/accenture-americas-ceo-john-walsh-fired-for-relationship-with-employee-read-companys-full-statement/articleshow/136531268.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T13:32:18+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136531335,imgsize-282574.cms"
+  },
+  {
+   "title": "Kansas man wrongly jailed 12 years dies 108 days after release; estate wins $18m",
+   "summary": "Olin “Pete” Coones spent more than 12 years in prison for a murder he did not commit. His conviction was overturned in 2020 after fresh evidence suggested that the woman he was accused of killing had killed her husband...",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-kansas-man-spent-more-than-12-years-in-prison-for-a-murder-he-did-not-commit-and-died-just-108-days-after-his-release-a-federal-jury-has-now-awarded-his-estate-18-million-in-damages/articleshow/136515538.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T13:29:31+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136515849,imgsize-132362.cms"
+  },
+  {
+   "title": "California teen on crutch loses In-N-Out job offer at 15; jury awards $21.1m",
+   "summary": "A California jury has awarded $21.1 million to Jonathan Williams, who was 15 when In-N-Out Burger withdrew a job offer in 2022 after learning that he used crutches because of a childhood spinal cord injury. The award...",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-california-teenager-who-used-a-crutch-was-offered-a-job-at-in-n-out-burger-at-15-but-had-the-offer-withdrawn-a-jury-has-now-awarded-him-21-1-million-in-a-disability-discrimination-case/articleshow/136515128.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T13:29:25+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136515426,imgsize-94382.cms"
+  },
+  {
+   "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+   "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T13:10:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T13:04:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "title": "Accenture sacks Americas CEO over relationship; Indian-origin man named successor",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/business/international-business/accenture-sacks-americas-ceo-john-walsh-over-relationship-with-employee-manish-sharma-named-successor/articleshow/136530118.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T12:56:14+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136530257,imgsize-760812.cms"
+  },
+  {
+   "title": "'आंबेडकर' नाम पर सेंसर बोर्ड ने जताया एतराज़, फ‍िल्‍म में क‍िया गया म्‍यूट, क्या है पूरा विवाद",
+   "summary": "तमिल फ़िल्म 'मक्कल कावलन' का निर्देशन संतोष कुमार ने किया है और एक्टर मणिकंदन ने मुख्य भूमिका निभाई है. 4 दिसंबर को सिनेमाघरों में रिलीज़ हुई इस फ़िल्म को लेकर विवाद शुरू हो गया है.",
+   "link": "https://www.bbc.com/hindi/articles/c6z0kexkjgv4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-07T12:54:34+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4af6/live/c883bc10-f22e-11f1-9783-c7064e7ae82a.jpg"
+  },
+  {
+   "title": "प्रचंड मोठे विंचू ते माणसाच्या आकाराची गोम; एकेकाळी पृथ्वीवर वावरणारे 7 महाकाय कीटक",
+   "summary": "पृथ्वीवर आजवर होऊन गेलेल्या सर्वात महाकाय कीटकवर्गीय जीवांची ही सफर नक्कीच थक्क करणारी आहे. यामध्ये चक्क एखाद्या कारइतक्या लांबलचक गोमवर्गीय जीवांपासून (मिलिपीड्स) ते छोट्या पक्ष्याएवढ्या मुंग्यांचा समावेश होता. इतकंच...",
+   "link": "https://www.bbc.com/marathi/articles/cq5y1x4dmvmyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Marathi",
+   "category": "Marathi",
+   "language": "mr",
+   "published": "2026-12-07T12:54:33+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1095/live/32abbca0-f22a-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "title": "US plans to use $300m from TikTok child privacy deal for Washington construction",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/world/us/tiktok-agreed-to-a-400-million-settlement-with-the-us-government-in-august-over-alleged-violations-of-childrens-privacy-laws-officials-now-plan-to-use-its-initial-300-million-payment-for-washington-construction-projects/articleshow/136530063.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T12:50:12+00:00",
+   "image": "https://static.toiimg.com/photo/msid-47529300.cms"
+  },
+  {
+   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T12:48:42+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "title": "'I want to play for India again': Krunal Pandya | EXCLUSIVE",
+   "summary": "Baroda and Royal Challengers Bengaluru's Krunal Pandya reflects on his obsession with trophies, mentoring young talents like Rasikh Salam Dar, and the logic behind his signature left-arm spinner's bouncer. He also...",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/there-is-no-better-feeling-than-representing-your-country-i-want-to-play-for-india-again-krunal-pandya-exclusive/articleshow/136528089.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T12:30:24+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136528851,imgsize-166940.cms"
+  },
+  {
+   "title": "Bought flat in Patna but never got possession: HC orders full refund with 9% interest",
+   "summary": "A significant ruling was delivered by the Patna high court regarding homebuyers' rights against a real estate firm. The court decided that failure to deliver a purchased flat constitutes a deficiency in service....",
+   "link": "https://timesofindia.indiatimes.com/city/patna/patna-couple-never-gets-possession-of-flat-bought-in-2012-as-it-was-occupied-under-earlier-deal-high-court-orders-builder-to-refund-full-amount-with-9-interest-calls-it-unfair-trade-practice/articleshow/136528330.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T12:17:39+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136528918,imgsize-1848200.cms"
+  },
+  {
+   "title": "Pickford fined £86k for careless driving in Lamborghini",
+   "summary": "The Everton and England goalkeeper admitted driving his supercar without due care and attention.",
+   "link": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T12:04:07+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8dd2/live/eb255c10-f247-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "title": "New 23-hour-a-day Wall Street trading kicks off",
+   "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-07T11:56:44+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png"
+  },
+  {
+   "title": "लडाखमध्ये भाजपला धक्का; स्थानिक प्रशासनावरील असंतोष की केंद्र सरकारवरील संताप?",
+   "summary": "संसदेच्या दोन्ही सभागृहांनी मतदारसंघ पुनर्रचना विधेयक मंजूर केल्यानंतरची ही पहिली निवडणूक होती. या निवडणुकीत भाजपच्या माजी खासदाराचाही पराभव झाला आहे.",
+   "link": "https://www.bbc.com/marathi/articles/cr3egxpzennwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Marathi",
+   "category": "Marathi",
+   "language": "mr",
+   "published": "2026-12-07T11:15:01+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a28/live/4c67a8f0-f1e6-11f1-8d49-a733407dd722.jpg"
+  },
+  {
+   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+   "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+   "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T11:11:22+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/f1f6ef50-f200-11f1-a167-498c6a0dbb76.jpg"
+  },
+  {
+   "title": "Bernie Sanders pushes US version of California tax Sergey Brin spent $100M+ to defeat",
+   "summary": "California voters have recently rejected Proposition 40, a proposed billionaire tax aimed at raising funds for healthcare. Sergey Brin, a Google co-founder, contributed significantly to the campaign against the measure....",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/californias-bill-that-google-founder-sergey-brin-spent-over-100-million-to-get-killed-may-make-a-comeback-across-america-as-bernie-sanders-and-ro-khanna-propose-/articleshow/136526677.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T11:09:19+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136526691,imgsize-19236.cms"
+  },
+  {
+   "title": "Bezos consortium wins approval to buy Liverpool stake",
+   "summary": "A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T11:09:03+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg"
+  },
+  {
+   "title": "RAF shot down drone heading towards UK's biggest warship",
+   "summary": "The unidentified drone was intercepted as it travelled towards the aircraft carrier HMS Prince of Wales.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5y1wdj7l3jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T11:01:10+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca3b/live/7c221ed0-f237-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+   "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructureThe bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana...",
+   "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T11:00:24+00:00",
+   "image": "https://i.guim.co.uk/img/media/5aba4d8e7606d18d8d06519ce540afb50895ad28/720_0_4419_3536/master/4419.jpg?width=140&quality=85&auto=format&fit=max&s=e7b327f0a92f917c8e6b7f919654f314"
+  },
+  {
+   "title": "Quote of the Day: Marcus Aurelius on what makes life happy",
+   "summary": "Marcus Aurelius, ascending to the throne in 161 AD, stands out as a pivotal philosopher-king. He championed Stoic thought, advocating for emotional resilience and moral goodness. His time as emperor was marked by...",
+   "link": "https://timesofindia.indiatimes.com/life-style/books/features/quote-of-the-day-by-marcus-aurelius-the-happiness-of-your-life-depends-on-just-one-thing-it-is-the-/articleshow/136518061.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T11:00:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136518321,imgsize-113975.cms"
+  },
+  {
+   "title": "इसराइल: आइज़नकोट ने किया 'इमरजेंसी सरकार' बनाने का एलान, लेकिन 'असली परीक्षा' अभी बाकी",
+   "summary": "गादी आइज़नकोट ने कहा कि उनकी ओर से हर उस पार्टी के लिए बातचीत का रास्ता खुला रहेगा, जो उनकी अगुवाई वाली सरकार में शामिल होना चाहती है. इसमें नेतन्याहू की दक्षिणपंथी पार्टी लिकुड भी शामिल है.",
+   "link": "https://www.bbc.com/hindi/articles/cv0l3e7g02rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-07T10:51:55+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg"
+  },
+  {
+   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+   "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T10:47:52+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg"
+  },
+  {
+   "title": "चित्रपटातील 'आंबेडकर' नाव वापरण्याची परवानगी सेन्सॉर बोर्डाने नाकारली, काय आहे प्रकरण?",
+   "summary": "चित्रपटात नायकाचे नाव 'आंबेडकर' आहे. त्यावर सेन्सॉर बोर्डाने हरकत घेतल्यामुळे, ज्या ठिकाणी नावाचा उल्लेख आहे तिथं म्युट करण्यात आले आहे. यावरुन सेन्सॉर बोर्डावर टीका होताना दिसत आहे.",
+   "link": "https://www.bbc.com/marathi/articles/cqpv9xl0l2jzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Marathi",
+   "category": "Marathi",
+   "language": "mr",
+   "published": "2026-12-07T10:21:58+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a04/live/11e88490-f198-11f1-b689-afaf8beccd4b.png"
+  },
+  {
+   "title": "मायावती की समर्थकों से इमोशनल अपील, क्‍या उत्तर प्रदेश के चुनाव पर कोई असर पड़ेगा",
+   "summary": "मायावती ने लखनऊ में अपने भाषण में उन सारी बातों का ज़िक्र किया जो उनके खोए जनाधार को वापस दिलाने में मदद कर सकता है. इसमें सबसे अहम बात रही समर्थकों से उनकी भावुक अपील. अक्सर दो टूक कहने वाली बीएसपी चीफ़ ने ऐसा क्यों कहा",
+   "link": "https://www.bbc.com/hindi/articles/cwlym0zgk288o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-07T10:05:35+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c66/live/000840b0-f212-11f1-aa37-a9310bdd8731.jpg"
+  },
+  {
+   "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+   "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+   "source": "NPR Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-07T10:01:00+00:00",
+   "image": ""
+  },
+  {
+   "title": "Inside the playbook of aggressive skincare stores, according to former employees",
+   "summary": "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+   "source": "NPR Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-07T10:00:00+00:00",
+   "image": ""
+  },
+  {
+   "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+   "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+   "source": "NPR Technology",
+   "category": "Technology",
+   "language": "en",
+   "published": "2026-12-07T10:00:00+00:00",
+   "image": ""
+  },
+  {
+   "title": "Why 5 major U.S. stock exchanges are extending trading hours",
+   "summary": "NPR's Michel Martin speaks with Bloomberg equities reporter Yiqin Shen about why five major U.S. stock exchanges are switching to trading 23 hours a day, five days a week.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours",
+   "source": "NPR Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-07T09:43:47+00:00",
+   "image": ""
+  },
+  {
+   "title": "Distilleries say tax rises forcing them to change how they work",
+   "summary": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
+   "link": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-07T09:30:42+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/640655f0-f223-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+   "title": "Hospitals given two years to eradicate corridor care",
+   "summary": "Health secretary brings forward deadline to end practice of treating patients in makeshift areas.",
+   "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T09:20:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da4f/live/ffc6d670-f207-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+   "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+   "link": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-07T09:15:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98cf/live/73635570-f219-11f1-805c-8fbfca3a3de6.jpg"
+  },
+  {
+   "title": "Are you already spending too much? Here's how to stop",
+   "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-07T09:11:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3342/live/719504a0-f246-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "title": "Warning ticket prices will rise if more budget airlines collapse",
+   "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
+   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-07T09:09:20+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg"
+  },
+  {
+   "title": "पंजाब में नशे के ख़िलाफ़ आवाज़ उठाना कितना जोख़िम भरा हो गया?",
+   "summary": "पंजाब सरकार का कहना है कि वो नशे के ख़िलाफ़ युद्ध लड़ रही है लेकिन बहुत से लोग कह रहे हैं कि 'चिट्टा' अब भी टॉफ़ियों की तरह खुलेआम बिक रहा है. ज़मीनी हक़ीक़त समझने के लिए बीबीसी संवाददाता राघवेंद्र राव और संदीप यादव पंजाब के...",
+   "link": "https://www.bbc.com/hindi/watch/cqvg203g078go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-07T08:12:38+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d076/live/037aab20-f212-11f1-aa37-a9310bdd8731.jpg"
+  },
+  {
+   "title": "पूर्व पति और उसके परिवार पर लाखों खर्च किए, लेकिन उन्होंने बेरहमी से उसकी हत्या कर दी",
+   "summary": "हॉन्ग कॉन्ग की मशहूर इनफ्लूएंसर एबी चोई ने तलाक़ के बाद भी पूर्व पति के परिवार की मदद की, तो फिर उसी परिवार ने उनकी हत्या क्यों कर दी?",
+   "link": "https://www.bbc.com/hindi/articles/cw20x40l6xnmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-07T07:54:07+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc53/live/08ee00d0-f171-11f1-b77b-cf755c7e0b43.jpg"
+  },
+  {
+   "title": "भारत चिप पावरहाउस बनना चाहता है, लेकिन उसके रास्ते में क्या हैं मुश्किलें",
+   "summary": "विशेषज्ञों का कहना है कि सरकार की कोशिशों के बावजूद ताइवान और दक्षिण कोरिया की बराबरी करने में भारत को अभी समय लगेगा.",
+   "link": "https://www.bbc.com/hindi/articles/c6j4r0ejz5lzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-07T06:30:06+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e35c/live/369eefa0-f205-11f1-8121-a112c7061cad.jpg"
+  },
+  {
+   "title": "North Korea calls on its citizens to crowdfund warship construction",
+   "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navyNorth Korea has turned to its citizens to crowdfund the construction of...",
+   "link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-07T05:58:28+00:00",
+   "image": "https://i.guim.co.uk/img/media/a9225613edd5a6a14f220e4154373b5a1f89fd17/822_4_4154_3325/master/4154.jpg?width=140&quality=85&auto=format&fit=max&s=5e5234e486afbc718b22d85d909ecdee"
+  },
+  {
+   "title": "वाघ नरभक्षक कधी बनतात? ते गवत खातात का? वन्यजीव अभ्यासकांनी सांगितली काही खास वैशिष्ट्ये",
+   "summary": "वाघांच्या स्वभावाविषयी काही महत्त्वाच्या गोष्टींबाबत वन्यजीव अभ्यासकांकडून जाणून घेण्याचा प्रयत्न आम्ही केला.",
+   "link": "https://www.bbc.com/marathi/articles/cwp83dyj008go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Marathi",
+   "category": "Marathi",
+   "language": "mr",
+   "published": "2026-12-07T05:45:27+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b23/live/03bd3230-f1ed-11f1-8a6a-99a06e0f920d.jpg"
   },
   {
    "title": "लिंक्डइनवर लोक आपल्या अपयशाबबत का पोस्ट करत आहेत? नोकरी मिळण्यासाठी याचा फायदा होतो का?",
@@ -52,7 +462,7 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/18f5/live/4fc40ba0-f1ec-11f1-8a6a-99a06e0f920d.jpg"
   },
   {
-   "title": "लद्दाख में बीजेपी को झटका क्यों लगा? स्थानीय शासन से नाराज़गी या केंद्र के ख़िलाफ़ गुस्सा?",
+   "title": "लद्दाख में बीजेपी को झटका, स्थानीय शासन से नाराज़गी या केंद्र के ख़िलाफ़ गुस्सा?",
    "summary": "इन निकाय चुनावों में बीजेपी के पूर्व सांसद की भी हार हो गई, जिनकी कभी प्रधानमंत्री नरेंद्र मोदी ने काफ़ी प्रशंसा की थी. वहीं लद्दाख के अधिकारों की मांग के लिए आंदोलन करने वाले सोनम वांगचुक ने इसे स्थानीय लोगों के गुस्से...",
    "link": "https://www.bbc.com/hindi/articles/cm879wp414nzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Hindi",
@@ -60,26 +470,6 @@
    "language": "hi",
    "published": "2026-12-07T03:21:30+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a28/live/4c67a8f0-f1e6-11f1-8d49-a733407dd722.jpg"
-  },
-  {
-   "title": "Tornado leaves trail of destruction in Arkansas, videos capture storm's fury - watch",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/world/us/tornado-leaves-trail-of-destruction-in-arkansas-videos-capture-storms-fury-watch/articleshow/136512657.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-07T02:59:18+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136513324,imgsize-18866554.cms"
-  },
-  {
-   "title": "Foes then, friends now: On Dec 8, BJP’s ‘Congress turncoats’, Badals to share stage",
-   "summary": "Political dynamics in Punjab take a twist as erstwhile detractors of the Badal family prepare to share a platform at a forthcoming rally. This event reveals the underlying contradictions within the BJP's Punjab unit,...",
-   "link": "https://timesofindia.indiatimes.com/city/chandigarh/foes-then-friends-now-on-dec-8-bjps-congress-turncoats-badals-to-share-stage/articleshow/136508659.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-07T02:54:50+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136513213,imgsize-65846.cms"
   },
   {
    "title": "वॉरेन बफ़ेट किसी कंपनी में पैसा लगाने से पहले क्या देखते थे? ये 6 बातें सीख सकते हैं",
@@ -112,124 +502,34 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be59/live/4942e2f0-f1de-11f1-8487-35e691816ac8.jpg"
   },
   {
-   "title": "Eisenkot says he's ready to form Israeli government",
-   "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-07T01:32:32+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg"
-  },
-  {
-   "title": "‘We don’t resign, we fight’: Netanyahu hits back as Eisenkot moves to form new govt",
-   "summary": "In a significant political development, Israeli Prime Minister Benjamin Netanyahu dismissed Gadi Eisenkot's proposal for a new government coalition. Eisenkot seeks to oust Netanyahu while courting support from various...",
-   "link": "https://timesofindia.indiatimes.com/world/middle-east/we-dont-resign-we-fight-netanyahu-hits-back-as-eisenkot-moves-to-form-new-govt/articleshow/136511935.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-07T01:29:07+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136512002,imgsize-91076.cms"
-  },
-  {
-   "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+   "title": "Harry Potter cast reassure fans over new TV show: 'We're not deleting the films'",
    "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
    "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "category": "Top",
    "language": "en",
    "published": "2026-12-07T01:20:04+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fede/live/34f3cdf0-ef63-11f1-99b6-a35a62fa4264.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99b/live/c909f320-f21a-11f1-99a1-253766e7ad8b.jpg"
   },
   {
-   "title": "Hospital bosses given one month to draw up plans to end corridor care",
-   "summary": "Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.",
-   "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-07T00:56:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4838/live/e88949d0-6570-11f1-b034-6181319b209d.png"
-  },
-  {
-   "title": "18 years after Yusuf Pathan, Rasikh Salam Dar scripts rare T20 final feat",
-   "summary": "Rasikh Salam Dar played a crucial role in Baroda's victory in the Syed Mushtaq Ali Trophy final. He scored an unbeaten 67 runs while also taking two important wickets during the match. Baroda bowled out Andhra for 150...",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/18-years-after-yusuf-pathan-rasikh-salam-dar-scripts-rare-t20-final-feat-in-smat/articleshow/136511780.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-07T00:56:24+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136511797,imgsize-146730.cms"
-  },
-  {
-   "title": "Hijab, 70cc engine & more: Iran's women get motorcycle licences but rules apply",
-   "summary": "Beginning December 22, women in Iran will gain the right to obtain motorcycle licenses legally. To apply, women must adhere to hijab guidelines, pass safety tests, and meet restrictions on engine size. This significant...",
-   "link": "https://timesofindia.indiatimes.com/world/middle-east/hijab-70cc-engine-limit-and-more-irans-women-riders-finally-get-motorcycle-licences-but-conditions-apply/articleshow/136511684.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-07T00:52:03+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136511764,imgsize-174404.cms"
-  },
-  {
-   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-07T00:45:21+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+   "title": "India wants to be a chip powerhouse. What's standing in its way?",
    "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
    "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
    "source": "BBC India",
    "category": "India",
    "language": "en",
    "published": "2026-12-07T00:28:13+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e351/live/c86a5390-f221-11f1-99a1-253766e7ad8b.jpg"
   },
   {
-   "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-   "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
-   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-07T00:05:38+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg"
-  },
-  {
-   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
-   "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-07T00:05:33+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg"
-  },
-  {
-   "title": "Mark Carney likely to join PM Modi at Toronto rally during Canada visit",
-   "summary": "Canadian Prime Minister Mark Carney is likely to attend a rally with Prime Minister Narendra Modi in Toronto next week. This event is expected to draw tens of thousands of attendees as Modi visits Canada for the first...",
-   "link": "https://timesofindia.indiatimes.com/india/mark-carney-likely-to-join-pm-modi-at-toronto-rally-during-canada-visit-report/articleshow/136511397.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-06T23:14:09+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136511413,imgsize-107966.cms"
-  },
-  {
-   "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
-   "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-   "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+   "title": "Why reading to kids can boost their life chances",
+   "summary": "Parents tell BBC News how a reading project is helping their children's chances of a healthy future.",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "category": "Top",
    "language": "en",
-   "published": "2026-12-06T22:51:59+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg"
+   "published": "2026-12-07T00:08:46+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c229/live/1a762b30-f20b-11f1-a094-5fdc692f3e33.jpg"
   },
   {
    "title": "Inside a tech rehab center",
@@ -252,61 +552,11 @@
    "image": ""
   },
   {
-   "title": "Musk confirms that screenshot of his chat with Bill Gates shared online is 'real'",
-   "summary": "Elon Musk has publicly criticized Bill Gates over philanthropy and Gates's reported short position against Tesla. Musk claimed that Gates's stance on climate change contradicts his financial actions against Tesla's...",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-confirms-that-the-screenshot-of-his-chat-with-bill-gates-shared-online-is-real-agrees-he-said-no-to-gates/articleshow/136510650.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-06T22:07:17+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136510872,imgsize-41882.cms"
-  },
-  {
-   "title": "Delimitation rift: INDIA bloc shuts doors on NCP(SP), RJD ahead of Winter session",
-   "summary": "NCP(SP) and RJD will exclude themselves from INDIA bloc strategy meetings after their support for the delimitation bill. TMC MP Derek O’Brien stated the unity of the opposition has been compromised by this decision....",
-   "link": "https://timesofindia.indiatimes.com/india/ncpsp-rjd-wont-be-part-of-india-bloc-strategy-meets-on-winter-session/articleshow/136509438.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-06T21:58:23+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136509460,imgsize-984677.cms"
-  },
-  {
-   "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
-   "summary": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
-   "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-06T21:45:56+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c474/live/9df78050-f1af-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "Body of missing child found in pond, say police",
-   "summary": "The child's death is being treated as unexplained but not suspicious, says Surrey Police.",
-   "link": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-06T20:36:16+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e389/live/f139f140-f19a-11f1-83d1-754153def42c.jpg"
-  },
-  {
-   "title": "What drives suicidal behaviour? AIIMS creates biobank for answers",
-   "summary": "India reported 1.7 lakh suicides in 2024, prompting researchers at AIIMS to investigate contributing biological factors. The Indian Database for Understanding Suicide will analyze genetic and psychological aspects...",
-   "link": "https://timesofindia.indiatimes.com/india/aiims-launches-database-with-650-brain-1200-blood-samples-to-probe-roots-of-suicidal-thoughts/articleshow/136508404.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-06T19:08:23+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136508455,imgsize-150179.cms"
-  },
-  {
-   "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
-   "summary": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
    "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
+   "source": "BBC Business",
+   "category": "Business",
    "language": "en",
    "published": "2026-12-06T18:46:09+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg"
@@ -342,16 +592,6 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f50/live/e63f6ae0-f18b-11f1-99b6-a35a62fa4264.jpg"
   },
   {
-   "title": "अंतरिक्ष में एआई डेटा सेंटर : पर्यावरण के लिए फ़ायदेमंद या नुक़सानदेह",
-   "summary": "अंतरिक्ष में डेटा सेंटरों का एक विशाल नेटवर्क बनाना, ऐसा विचार है जो कभी भविष्य की कल्पना जैसा लगता था. लेकिन अमेरिकी नियामकों से मिली मंज़ूरी ने इस विचार को हक़ीक़त के और क़रीब ला दिया है.",
-   "link": "https://www.bbc.com/hindi/articles/c6d71zdgwx8qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-06T15:29:45+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1227/live/77f7c660-f184-11f1-b8ec-f71800d56289.png"
-  },
-  {
    "title": "पाकिस्तानातील महत्त्वाच्या सोन्याच्या खाण प्रकल्पावर हल्ला; 3 परदेशींसह 16 जणांचा मृत्यू",
    "summary": "जगातील सोने आणि तांब्याच्या सर्वात मोठ्या साठ्यांपैकी एक म्हणून 'रेको डिक' प्रकल्पाकडे पाहिलं जातं. बॅरिक गोल्डच्या म्हणण्यानुसार, या प्रकल्पाच्या दुसऱ्या टप्प्यात दरवर्षी 4 लाख टनांपर्यंत तांब्याचं उत्पादन होऊ शकतं.",
    "link": "https://www.bbc.com/marathi/articles/c9m2j1kez5g7o?at_medium=RSS&at_campaign=rss",
@@ -360,16 +600,6 @@
    "language": "mr",
    "published": "2026-12-06T15:19:08+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/acfd/live/64ab36d0-f186-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-   "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-06T15:00:43+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbff/live/5360b8a0-f163-11f1-99a1-253766e7ad8b.jpg"
   },
   {
    "title": "Business secretary warns against laws to slow AI development",
@@ -382,36 +612,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg"
   },
   {
-   "title": "रोहित पवार क्या महाराष्ट्र की राजनीति में नया सितारा बनकर उभर रहे हैं",
-   "summary": "2017 में सक्रिय राजनीति में क़दम रखने वाले रोहित पवार आगे किस दिशा में जाएंगे, यह देखना अहम होगा. उनके अब तक के पूरे राजनीतिक सफ़र पर एक नज़र.",
-   "link": "https://www.bbc.com/hindi/articles/c9y7rj7v67lmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-06T14:29:06+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/54b9/live/bffb9320-f14c-11f1-98c5-919928b99041.jpg"
-  },
-  {
-   "title": "शरद पवारांच्या भेटीला आधी अदानी आणि आता फडणवीस; महाराष्ट्रात नेमकं काय घडतंय?",
-   "summary": "डिलिमिटेशन विधेयक मंजूर झाल्यानंतर राज्याच्या राजकारणात पुन्हा एकदा धुसफुस दिसून येत आहे. राष्ट्रवादी काँग्रेसच्या (शरदचंद्र पवार) भूमिकेवरून अनेक अंदाज लावले जात आहेत.",
-   "link": "https://www.bbc.com/marathi/articles/c6782j2383ggo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Marathi",
-   "category": "Marathi",
-   "language": "mr",
-   "published": "2026-12-06T14:08:17+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c471/live/813b2380-f16a-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "title": "Police probe part of Lucy Letby investigation",
-   "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
-   "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-06T14:06:13+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad06/live/b2b1eb80-3892-11ef-b612-21c9c8956b53.jpg"
-  },
-  {
    "title": "Australia lags behind Asian trading partners in electrification, report finds",
    "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposedSign up for climate and environment editor Adam Morton’s free Clear Air newsletter...",
    "link": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
@@ -420,26 +620,6 @@
    "language": "en",
    "published": "2026-12-06T14:01:00+00:00",
    "image": "https://i.guim.co.uk/img/media/4645269811c681e45d130f23d9572155963cd085/317_0_2218_1774/master/2218.jpg?width=140&quality=85&auto=format&fit=max&s=6ddd010fd78e4a26d71e15095e323baf"
-  },
-  {
-   "title": "Two men arrested after girl dies crossing Channel",
-   "summary": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
-   "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-06T13:48:30+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a8b/live/d606d8a0-f1ba-11f1-b2b8-1bfbd6abcda4.jpg"
-  },
-  {
-   "title": "Kneel for Nvidia: The Indian-American who said no to Trump says yes to Jensen Huang",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/world/us/kneel-for-nvidia-the-man-who-said-no-to-trump-says-yes-to-jensen-huang/articleshow/136501499.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-06T13:46:58+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136501689,imgsize-1142010.cms"
   },
   {
    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
@@ -452,46 +632,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg"
   },
   {
-   "title": "प्राणीसंग्रहालयातून पळून गेलेल्या वाघाचा शोध घेण्यासाठी शेळ्या आणि ड्रोनचा वापर, शोधमोहीम सुरू",
-   "summary": "चेन्नईजवळील वंडलूर येथील अरिग्नार अण्णा प्राणिसंग्रहालयातून पळून गेलेल्या वाघाचा शोध 5 डिसेंबरच्या सकाळपासून सुरू आहे.",
-   "link": "https://www.bbc.com/marathi/articles/c3y0xd0y7v7lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Marathi",
-   "category": "Marathi",
-   "language": "mr",
-   "published": "2026-12-06T12:40:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e0c4/live/4e7675b0-f12b-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "title": "कम उम्र में क्यों झड़ रहे हैं बाल, तेल और सीरम से कितना फ़ायदा होता है?",
-   "summary": "बाल झड़ना आम समस्या है, मगर अगर सही समय पर डॉक्टर को दिखा लिया जाए तो काफ़ी हद तक बाल टूटना कम किया जा सकता है. इसके अलावा और क्या-क्या ख्याल रखना चाहिए, वही बताता है ये आर्टिकल.",
-   "link": "https://www.bbc.com/hindi/articles/c64gnj24j9njo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-06T12:35:37+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a6d/live/458f7200-f098-11f1-ab1e-638231f493e9.jpg"
-  },
-  {
-   "title": "पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी",
-   "summary": "प्रधानमंत्री नरेंद्र मोदी के दौरे के ख़िलाफ़ मार्च करने वाले प्रदर्शनकारियों का कहना है कि 6 दिसंबर को बाबरी मस्जिद को गिराया गया था. ऐसे में प्रधानमंत्री मोदी का तिरुपरनकुंद्रम आना निंदनीय है.",
-   "link": "https://www.bbc.com/hindi/articles/c8qlqgq010vqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-06T11:49:40+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fecc/live/0d1276d0-f169-11f1-b77b-cf755c7e0b43.jpg"
-  },
-  {
-   "title": "'पवार असूनही ते शरद पवारांसारखे नाहीयेत, हे रोहित पवारांना सिद्ध करावं लागेल'; कसा राहिलाय त्यांचा आजवरचा प्रवास?",
-   "summary": "2017 मध्ये सक्रिय राजकारणात आलेल्या रोहित पवारांची पुढची दिशा नक्की काय असणार आहे? हे पाहणं महत्त्वाचं ठरणार आहे. या पार्श्वभूमीवर, त्यांच्या आजवरच्या एकूण राजकीय कारकिर्दीचा घेतलेला हा आढावा...",
-   "link": "https://www.bbc.com/marathi/articles/crp3e20947pqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Marathi",
-   "category": "Marathi",
-   "language": "mr",
-   "published": "2026-12-06T11:18:55+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/54b9/live/bffb9320-f14c-11f1-98c5-919928b99041.jpg"
-  },
-  {
    "title": "Two British men freed after 18 years in Dubai prison",
    "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
    "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
@@ -500,16 +640,6 @@
    "language": "en",
    "published": "2026-12-06T11:04:08+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg"
-  },
-  {
-   "title": "गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र",
-   "summary": "गौतम गंभीर और पूर्व क्रिकेटरों के बीच जारी विवाद में अब पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास की टिप्पणी भी सामने आई है. उन्होंने उस वक़्त को याद किया जब भारत और पाकिस्तान के बीच जंग चल रही थी, तब वो और सुनील...",
-   "link": "https://www.bbc.com/hindi/articles/cmpdw8wv8413o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-06T11:00:35+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a6f/live/dc1d7390-f163-11f1-8477-69f8b8f099c0.jpg"
   },
   {
    "title": "Hits, misses and hidden gems - the games that made 2026",
@@ -522,7 +652,7 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
   },
   {
-   "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+   "title": "It's called '23/5' — and it marks a big change for stocks in the U.S.",
    "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
    "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
    "source": "NPR Business",
@@ -530,16 +660,6 @@
    "language": "en",
    "published": "2026-12-06T10:00:00+00:00",
    "image": ""
-  },
-  {
-   "title": "अमेरिका में 1961 के बाद पहली बार सेना के फ़ायरिंग स्क्वॉड से दी गई मौत की सज़ा, क्या है मामला?",
-   "summary": "निदाल हसन 1961 के बाद से अमेरिकी सेना की ओर से मौत की सज़ा पाने वाले पहले व्यक्ति हैं. उनकी मौत की सजा को लेकर कई सालों तक क़ानूनी लड़ाई चली, जो इस हफ़्ते लगभग सुप्रीम कोर्ट तक पहुंच गई थी.",
-   "link": "https://www.bbc.com/hindi/articles/cmdx1gd4g26zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-06T08:31:09+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
   },
   {
    "title": "ज़ीनत अमान: हिंदी सिनेमा की पहली 'कूल गर्ल' की जर्नी अब 'द डर्टी पिक्चर 2' में दिखेगी",
@@ -550,16 +670,6 @@
    "language": "hi",
    "published": "2026-12-06T05:02:56+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/542c/live/a6488e40-f0d1-11f1-9105-71ad8febac3b.jpg"
-  },
-  {
-   "title": "ग्राऊंड रिपोर्ट : 'आमच्या जमिनीवर चीनचा ताबा'; अरुणाचल सीमेवरील ग्रामस्थांचा दावा",
-   "summary": "ताकसिंग हे अरुणाचल प्रदेशातील अपर सुबनसिरी जिल्ह्यातील गाव आहे. तिबेटच्या जवळ असलेलं हे भारताच्या हद्दीतील शेवटचं गाव आहे. येथील स्थानिक रहिवासी मिंगफा यांचा दावा आहे की, इथल्या लोकांच्या जमिनीवर चीनने 'कब्जा' केला आहे.",
-   "link": "https://www.bbc.com/marathi/articles/cq8j4xmk74zdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Marathi",
-   "category": "Marathi",
-   "language": "mr",
-   "published": "2026-12-06T02:14:58+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b93/live/75ab68a0-f0c4-11f1-9105-71ad8febac3b.png"
   },
   {
    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -612,16 +722,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg"
   },
   {
-   "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-   "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reportsTwenty-six people have died after being trapped in a burning tunnel on an expressway in China after a...",
-   "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-05T13:01:34+00:00",
-   "image": "https://i.guim.co.uk/img/media/851b45f3d8c484659d25bd1884590217b4e95dd1/787_77_2318_1856/master/2318.jpg?width=140&quality=85&auto=format&fit=max&s=cbd4c10097bba356242b2c2d6145eb3f"
-  },
-  {
    "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
    "summary": "NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
@@ -645,8 +745,8 @@
    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Business",
+   "source": "BBC Technology",
+   "category": "Technology",
    "language": "en",
    "published": "2026-12-05T10:59:40+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
@@ -725,8 +825,8 @@
    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Business",
+   "source": "BBC Technology",
+   "category": "Technology",
    "language": "en",
    "published": "2026-12-04T21:14:42+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"
@@ -752,16 +852,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg"
   },
   {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "summary": "Economists had expected the economy to add 90,000 in the month.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-04T14:59:42+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg"
-  },
-  {
    "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
    "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrestEdmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024...",
    "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
@@ -780,16 +870,6 @@
    "language": "en",
    "published": "2026-12-04T14:00:55+00:00",
    "image": "https://i.guim.co.uk/img/media/d27da763e5e7de8ea3cfccb99464cadda0ac1a89/1110_0_10240_8192/master/10240.jpg?width=140&quality=85&auto=format&fit=max&s=24e743c53a1422a84b30eb0afed0ac2c"
-  },
-  {
-   "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-   "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’France has returned the remains of six Indigenous people who died while on exhibit at a “human...",
-   "link": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-04T13:55:17+00:00",
-   "image": "https://i.guim.co.uk/img/media/f16e1dc4024dd7fee945db34b1fac81d267fb209/368_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b8796436b98dbb582cbf7324cc421598"
   },
   {
    "title": "Wall Street to launch all-night share trading",
@@ -902,16 +982,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dfb/live/a1096580-ef91-11f1-8334-f50350eb67fe.jpg"
   },
   {
-   "title": "Why people see totally different social media comments",
-   "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "category": "Technology",
-   "language": "en",
-   "published": "2026-12-04T00:14:54+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
    "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
    "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
@@ -1022,36 +1092,6 @@
    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg"
   },
   {
-   "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-   "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-   "source": "NPR Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-01T18:10:24+00:00",
-   "image": ""
-  },
-  {
-   "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
-   "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
-   "source": "NPR Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-01T11:30:00+00:00",
-   "image": ""
-  },
-  {
-   "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
-   "summary": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
-   "source": "NPR Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-01T10:00:00+00:00",
-   "image": ""
-  },
-  {
    "title": "India could get a bigger parliament - but will that make democracy stronger?",
    "summary": "India plans to expand parliament, but will more MPs strengthen democracy without reforms to ensure accountability and scrutiny?",
    "link": "https://www.bbc.co.uk/news/articles/c6vg2vnz3vg5o?at_medium=RSS&at_campaign=rss",
@@ -1060,26 +1100,6 @@
    "language": "en",
    "published": "2026-12-01T00:03:12+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bb307c00-ed66-11f1-ae3c-8f16736f1535.jpg"
-  },
-  {
-   "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-   "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
-   "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-11-30T00:20:52+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b550/live/e15f3410-ea42-11f1-9fc4-ef897a334b75.jpg"
-  },
-  {
-   "title": "The 'Tamasha queen' whose fans paid for a show that never happened",
-   "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-   "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-11-28T00:50:11+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbd/live/d9f6b7b0-e97b-11f1-acd8-af22a7ebb474.jpg"
   },
   {
    "title": "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
@@ -1100,16 +1120,6 @@
    "language": "en",
    "published": "2026-11-25T01:02:13+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e93a/live/237a32d0-e7d4-11f1-939f-471cde339c0e.jpg"
-  },
-  {
-   "title": "Tech Life",
-   "summary": "Experts from around the world plot the progress of AI development every five years.",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "category": "Technology",
-   "language": "en",
-   "published": "2026-11-24T21:00:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppq4sx.jpg"
   },
   {
    "title": "India's religious make-up - what a new Pew study says about Hindus and Muslims",
