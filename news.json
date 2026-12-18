@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:28:07.932512+00:00",
+ "updated": "2026-12-18T21:16:42.799595+00:00",
  "stories": [
   {
    "title": "तेजस्वी यादव ने योगी के मौलाना वाले बयान पर कहा, 'मुसलमान विरोध में इतना नीचे नहीं गिरना चाहिए'",
@@ -8,68 +8,238 @@
    "source": "BBC Hindi",
    "category": "Hindi",
    "language": "hi",
-   "published": "2026-12-18T17:28:07.696656+00:00",
+   "published": "2026-12-18T21:16:42.258913+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ece7/live/b36a15e0-fafd-11f1-b462-6bbda1ac84cb.png"
   },
   {
-   "title": "Afghan men jailed for train sex attack on girl, 14",
-   "summary": "Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.",
-   "link": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-18T17:26:46+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60ff/live/c367f940-e44a-11f1-9192-3924a59e54c7.png"
-  },
-  {
-   "title": "Glasgow Carnival evacuated after people injured on ride",
-   "summary": "Police said people had been asked to leave the Scottish Event Campus to allow emergency services access.",
+   "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+   "summary": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
    "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "category": "Top",
    "language": "en",
-   "published": "2026-12-18T17:20:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8d3/live/edca1c50-fb05-11f1-a65e-c357c97eeb8b.jpg"
+   "published": "2026-12-18T21:12:38+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6f2/live/6ed482c0-fb12-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Collegium picks additional solicitor general Nataraj for SC judgeship",
+   "summary": "The Supreme Court collegium, led by Chief Justice Surya Kant, recommended senior advocate and ASG K M Nataraj for appointment as a Supreme Court judge on December 18, 2026. The move came two days after it backed High...",
+   "link": "https://timesofindia.indiatimes.com/india/collegium-picks-additional-solicitor-general-nataraj-for-sc-judgeship/articleshow/136862901.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:50:12+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136863225,imgsize-39762.cms"
+  },
+  {
+   "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+   "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year careerGeneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and...",
+   "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-18T20:48:02+00:00",
+   "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=140&quality=85&auto=format&fit=max&s=2de15adac9c07a8ab452e48308612d90"
+  },
+  {
+   "title": "Gangster & Rohtak honeytrap suspect extradited from Baku",
+   "summary": "Azerbaijan deported Jahanvi Malik and Kunal Mahajan, a gangster, to India following agency operations. At Delhi airport, the NIA detained them and started questioning Malik about gang connections and an extortion...",
+   "link": "https://timesofindia.indiatimes.com/india/gangster-rohtak-honeytrap-suspect-extradited-from-baku/articleshow/136862900.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:45:54+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136863192,imgsize-54724.cms"
+  },
+  {
+   "title": "In call with PM Modi, Israel PM backs talks on FTA; West Asia crisis discussed",
+   "summary": "A call between PM Narendra Modi and his Israeli counterpart Gadi Eisenkot opened with congratulations and India’s backing for peace in West Asia. Their first discussion since Eisenkot assumed office covered security,...",
+   "link": "https://timesofindia.indiatimes.com/india/in-call-with-pm-modi-israel-pm-backs-talks-on-fta-west-asia-crisis-discussed/articleshow/136862898.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:41:51+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136863136,imgsize-145618.cms"
+  },
+  {
+   "title": "Bihar judge gets SC rap for ignoring bail order, to pay Rs 1 lakh to jailed man",
+   "summary": "The Supreme Court ordered a Bihar judge to undergo training after he violated an anticipatory bail order. He cannot handle criminal cases until then, and the Patna High Court chief justice was asked to consider further...",
+   "link": "https://timesofindia.indiatimes.com/india/bihar-judge-gets-sc-rap-for-ignoring-bail-order-to-pay-rs-1-lakh-to-jailed-man/articleshow/136862897.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:40:06+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136863133,imgsize-248119.cms"
+  },
+  {
+   "title": "Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt",
+   "summary": "The Supreme Court asked West Bengal to reconsider ration denial for people removed from voter lists after SIR. Judges said social welfare benefits form part of citizens’ Article 21 rights, but declarations alone cannot...",
+   "link": "https://timesofindia.indiatimes.com/india/dont-deny-ration-to-those-off-voter-rolls-supreme-court-to-west-bengal-govt/articleshow/136862896.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:39:18+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136863128,imgsize-218328.cms"
+  },
+  {
+   "title": "Supreme Court upholds trial court order allowing survey of Sambhal mosque",
+   "summary": "The Supreme Court upheld a trial court’s decision to appoint an advocate commissioner to inspect Shahi Jama Masjid in Sambhal, including through photography and videography. The civil suit disputes the mosque’s...",
+   "link": "https://timesofindia.indiatimes.com/india/supreme-court-upholds-trial-court-order-allowing-survey-of-sambhal-mosque/articleshow/136862895.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:38:01+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136863095,imgsize-135144.cms"
+  },
+  {
+   "title": "No toll can be collected if road is unfinished, broken: Supreme Court",
+   "summary": "The Supreme Court ruled that toll collection must stop when highways are unfinished, damaged, or poorly maintained. It upheld a temporary order setting tolls at Lakhanpur and Bann plaza to 20 per cent. The justices said...",
+   "link": "https://timesofindia.indiatimes.com/india/no-toll-can-be-collected-if-road-is-unfinished-broken-supreme-court/articleshow/136862894.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:36:57+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136863077,imgsize-196917.cms"
+  },
+  {
+   "title": "Curbs proposed on use of AI chatbots by children, it’s up to MeitY to take call",
+   "summary": "A proposed set of safeguards aims to reshape how children use chatbots and digital companions on social and gaming platforms. It could block access for children aged 13–15, permit those aged 16–17 only with safeguards,...",
+   "link": "https://timesofindia.indiatimes.com/india/curbs-proposed-on-use-of-ai-chatbots-by-children-its-up-to-meity-to-take-call/articleshow/136862893.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:35:05+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136863058,imgsize-47906.cms"
+  },
+  {
+   "title": "Miami Beach hotel fought road closures; court upholds curbs on city's powers",
+   "summary": "After permits expired, Miami Beach continued closing Ocean Drive, leading Clevelander owners to sue, saying closures disrupted hotel guests’ access and business at their 10th Street hotel. Trial judges found the owners...",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-miami-beach-hotel-challenged-road-closures-introduced-during-the-pandemic-arguing-they-disrupted-access-to-its-property-appeals-judges-have-upheld-a-ban-on-the-city-closing-ten-blocks-without-county-approval/articleshow/136821936.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:29:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136822023,imgsize-960973.cms"
+  },
+  {
+   "title": "Texas turns remains of 6,620ft bridge into reef; seven types of fish spotted",
+   "summary": "A former Gulf Coast crossing is beginning a second life beneath the waves. After the western section of the Queen Isabella Causeway became unsafe, Texas officials removed asbestos, prepared the concrete, and placed it...",
+   "link": "https://timesofindia.indiatimes.com/science/wildlife/a-6620-foot-bridge-in-texas-deteriorated-into-a-safety-hazard-officials-moved-its-concrete-remains-offshore-to-create-an-artificial-reef-surveys-have-already-documented-seven-types-of-fish-around-the-rubble/articleshow/136819070.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:27:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136819220,imgsize-156616.cms"
+  },
+  {
+   "title": "Why reminding children how hard your childhood was may make them feel guilty",
+   "summary": "Parents can talk about difficult experiences from their childhood, but repeatedly recalling past sacrifices may leave children feeling indebted. Such reminders can make children feel guilty for raising concerns and less...",
+   "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-keep-reminding-children-how-difficult-their-own-childhood-was-may-make-them-feel-guilty-for-having-an-easier-life-how-can-parents-share-their-struggles-without-making-children-feel-indebted/articleshow/136822277.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T20:25:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136823088,imgsize-1343868.cms"
+  },
+  {
+   "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+   "summary": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+   "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-18T20:19:17+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90b5/live/5fbc0b80-fb0a-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+   "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removalAn Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is...",
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-18T20:06:26+00:00",
+   "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3"
+  },
+  {
+   "title": "Government publishes data on foreign national convictions after legal challenge",
+   "summary": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
+   "link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-18T19:55:04+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b5f/live/dcae8210-fafd-11f1-ab45-c5c33df3b5a5.jpg"
+  },
+  {
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-18T19:55:02+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
+  },
+  {
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their...",
+   "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-18T19:23:13+00:00",
+   "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e"
+  },
+  {
+   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+   "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leaderEarly screenings in China of Dune: Part Three have reportedly been cancelled...",
+   "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-18T19:13:43+00:00",
+   "image": "https://i.guim.co.uk/img/media/95a2e76347b385597fbfdc7c540ecf7d4e26db32/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f9e3951d8080211898452498b91332a6"
+  },
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-18T18:22:59+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+  },
+  {
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "category": "Technology",
+   "language": "en",
+   "published": "2026-12-18T18:08:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg"
+  },
+  {
+   "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+   "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiryRFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit itRobert F Kennedy...",
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-18T17:58:54+00:00",
+   "image": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e"
   },
   {
    "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-   "summary": "Quebec police had wide latitude to pull over drivers, but court found race had large role in determining who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated...",
+   "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their...",
    "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
    "source": "The Guardian",
    "category": "Top",
    "language": "en",
    "published": "2026-12-18T17:18:16+00:00",
    "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb"
-  },
-  {
-   "title": "‘People will elect us for 30 yrs’: Shah reiterates confidence in BJP's long-term rule",
-   "summary": "Amit Shah told World Hindu Congress delegates voters would elect governments aligned with BJP ideology. He connected confidence to 2017 prediction, saying the government fulfilled Shyama Prasad Mukherjee's Kashmir...",
-   "link": "https://timesofindia.indiatimes.com/india/people-will-elect-us-for-30-years-amit-shah-reiterates-confidence-in-bjps-long-term-rule/articleshow/136858799.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T17:12:18+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136859162,imgsize-66208.cms"
-  },
-  {
-   "title": "Kansas mum thought son was on day trip; UAE court battles lasted nearly 4 years",
-   "summary": "Lana Borysov's son Andrew was taken by his father to Dubai in January 2023 without her permission. After finding their car at Kansas City airport, Borysov pursued his return through courts in the United States and UAE....",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-kansas-mother-found-the-family-car-at-an-airport-in-2023-when-she-thought-her-son-was-on-a-day-trip-she-says-it-took-proceedings-in-three-uae-courts-to-bring-him-home-nearly-four-years-later/articleshow/136857538.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T16:41:17+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136857666,imgsize-2010133.cms"
-  },
-  {
-   "title": "Prince died without a will; sisters allege over $1m diverted from his estate",
-   "summary": "Sharon and Norrine Nelson have filed a contempt motion seeking to remove managers of Prince Legacy LLC, alleging that $1.1 million was diverted. They want repayment, a full accounting, and audits of related entities....",
-   "link": "https://timesofindia.indiatimes.com/real-estate/news/princes-sisters-say-more-than-1-million-was-improperly-diverted-from-his-estate-10-years-after-he-died-without-a-will-and-they-want-a-judge-to-remove-its-2-managers-and-order-the-money-returned/articleshow/136858342.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T16:40:13+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136858374,imgsize-60572.cms"
   },
   {
    "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
@@ -82,16 +252,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f0d/live/09dbbd00-fb05-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-   "summary": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
-   "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-18T16:29:25+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091f/live/9fef8360-fafd-11f1-ab45-c5c33df3b5a5.jpg"
-  },
-  {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -100,16 +260,6 @@
    "language": "en",
    "published": "2026-12-18T16:25:48+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
-  },
-  {
-   "title": "Husband’s infertility confirmed, woman alleges in-laws pressured her to conceive with another man",
-   "summary": "A woman in Agra has accused her husband and in-laws of domestic abuse and dowry harassment, alleging they pressured her to have sex with another man after her husband was found infertile. She said her family spent about...",
-   "link": "https://timesofindia.indiatimes.com/city/agra/agra-woman-accuses-husband-in-laws-of-dowry-harassment-abuse-after-medical-tests-reveal-his-infertility-alleges-they-pressured-her-to-have-sexual-relations-with-another-man-to-conceive/articleshow/136857781.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T16:16:01+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136858097,imgsize-1173189.cms"
   },
   {
    "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
@@ -122,16 +272,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe41/live/76f24ed0-fafc-11f1-ab45-c5c33df3b5a5.jpg"
   },
   {
-   "title": "'You will not work anymore': How Nishad's first world medal changed his family's life",
-   "summary": "Two-time Paralympic medallist Nishad Kumar recalls how a Rs 8 lakh reward for his 2019 World Championships bronze changed his family's fortunes. Speaking to TimesofIndia.com at TOISA in Dehradun, the Asian Para Games...",
-   "link": "https://timesofindia.indiatimes.com/sports/toisa/exclusive-you-will-not-work-anymore-how-nishad-kumars-first-world-medal-changed-his-familys-life/articleshow/136857443.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T15:54:06+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136857552,imgsize-391578.cms"
-  },
-  {
    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
    "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
@@ -140,16 +280,6 @@
    "language": "en",
    "published": "2026-12-18T15:52:14+00:00",
    "image": ""
-  },
-  {
-   "title": "Queen Elizabeth II enjoyed its food; UK's oldest Indian eatery faces eviction",
-   "summary": "After serving London diners for a century and welcoming royalty, Hollywood stars and political figures, Michelin-starred Veeraswamy must leave its Regent Street home. The restaurant lost its court battle against the...",
-   "link": "https://timesofindia.indiatimes.com/world/uk/queen-elizabeth-ii-dined-on-its-food-charlie-chaplin-was-among-its-famous-guests-now-uks-oldest-indian-restaurant-veeraswamy-faces-eviction-after-100-years-as-king-charles-crown-estate-wins-court-battle/articleshow/136857140.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T15:41:50+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136857221,imgsize-127981.cms"
   },
   {
    "title": "झारखंडः नवजात बच्चे की बिक्री का मामला, माता-पिता ने बताई आपबीती",
@@ -182,56 +312,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg"
   },
   {
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-18T15:16:26+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
-  },
-  {
-   "title": "What India sold, what India bought: Decoding country's global trade in 2026",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/what-india-sold-what-india-bought-decoding-the-countrys-global-trade-in-2026/articleshow/136855597.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T15:02:43+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136856310,imgsize-576344.cms"
-  },
-  {
-   "title": "25 Tejas jets ready, IAF agrees to induct Mark 1A fighters ‘with concessions’",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/defence/news/25-tejas-jets-ready-iaf-agrees-to-induct-mark-1a-fighters-with-concessions/articleshow/136855273.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T14:40:48+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136855821,imgsize-74926.cms"
-  },
-  {
-   "title": "'Ignore the noise': What LSG bosses told Rs 19.75 crore IPL recruit Siddharth Joon",
-   "summary": "After securing his IPL auction deal, Joon said LSG coaches advised him to focus on cricket, practice, routine and family instead of outside comments. Owner Sanjeev Goenka congratulated him and encouraged him to keep...",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/stay-grounded-ignore-the-noise-what-lsg-bosses-told-rs-19-75-crore-ipl-recruit-siddharth-joon/articleshow/136855703.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T14:38:50+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136855790,imgsize-126682.cms"
-  },
-  {
-   "title": "'Lying in pool of blood': Brother of ex-Telangana minister found murdered in Warangal",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/india/lying-in-pool-of-blood-brother-of-ex-telangana-minister-basavaraj-saraiah-found-murdered-in-warangal/articleshow/136854486.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T14:34:52+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136855614,imgsize-26920.cms"
-  },
-  {
    "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
    "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
    "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
@@ -252,16 +332,6 @@
    "image": ""
   },
   {
-   "title": "007 will return - James Bond game sequel revealed to be in the works",
-   "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "category": "Technology",
-   "language": "en",
-   "published": "2026-12-18T14:00:56+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg"
-  },
-  {
    "title": "3 दिवसांच्या बाळाचं 8 सेंटीमीटर आकाराचं फुप्फुस 5 महिन्यांच्या मुलीमध्ये कसं बसवलं?",
    "summary": "या यशस्वी शस्त्रक्रियेमुळे ज्युलिएटाला नवीन आयुष्य मिळालं. डॉक्टरांच्या मते, फुफ्फुस दान करणारं हे बाळ जगातील सर्वात कमी वयाच्या दात्यांपैकी एक होतं.",
    "link": "https://www.bbc.com/marathi/articles/c6lykke3d4gvo?at_medium=RSS&at_campaign=rss",
@@ -270,16 +340,6 @@
    "language": "mr",
    "published": "2026-12-18T13:20:21+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/133c/live/f9a10240-f94e-11f1-a11e-7d1d67700488.jpg"
-  },
-  {
-   "title": "Salesforce CEO’s 'clear message' for Brad Smith & others calling for brakes on AI",
-   "summary": "Salesforce CEO Marc Benioff says AI is accelerating and security has to outrun it, as Microsoft President Brad Smith pushes Congress for AI safety laws and emergency brakes. After AI policy meetings in Miami, Benioff...",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/salesforce-ceo-marc-benioff-has-a-message-for-microsofts-brad-smith-and-others-calling-for-brakes-on-ai-one-thing-clear-and-that-is-ai-is-/articleshow/136853576.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T13:17:53+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136853626,imgsize-38732.cms"
   },
   {
    "title": "पीएम मोदी ने किया उद्घाटन, 1,800 करोड़ ख़र्च कर बने 30 हज़ार घर, फिर भी मज़दूर क्यों नहीं रहना चाहते यहां?",
@@ -302,6 +362,16 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
+   "title": "US adds citizenship form for Green Card applicants, seeks 5 years of social media handles",
+   "summary": "USCIS will require naturalisation applicants to list social media usernames used over the past five years on Form N-400. The information will support identity checks and screening for fraud, security risks, and public...",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/uscis-adds-new-citizenship-form-for-green-card-applicants-will-collect-additional-information-including-applicants-list-of-usernames-and-handles-on-facebook-x-and-instagram-over-last-five-years-immigration-authority-says-this-information-will-ensure-/articleshow/136852723.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-18T12:47:05+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136852796,imgsize-67586.cms"
+  },
+  {
    "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
    "summary": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
    "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
@@ -320,16 +390,6 @@
    "language": "en",
    "published": "2026-12-18T12:20:42+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg"
-  },
-  {
-   "title": "The Don is done: Trump empire begins to crumble",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/world/us/veto-corleone-the-don-loses-control-of-gop/articleshow/136851632.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T12:17:20+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136856894,imgsize-45898.cms"
   },
   {
    "title": "How does parental leave affect consumption habits?",
@@ -372,16 +432,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae01/live/4c8350e0-faf2-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-   "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced peopleA big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds...",
-   "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-18T11:17:06+00:00",
-   "image": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=97d6bb4d7b5a90ec95e6c08a75a71644"
-  },
-  {
    "title": "डॉ. बालाजी फाळके प्रकरण : 450 कोटींचं टेंडर, 4 पानी पत्र अन् दोघांना अटक; काय म्हणाले मुख्यमंत्री?",
    "summary": "मुंबईतील महात्मा गांधी स्मारक रुग्णालयाचे वैद्यकीय अधीक्षक डॉ. बालाजी फाळके (52) यांचा मृतदेह नागपुरातील एका गेस्ट रूममध्ये आढळला.",
    "link": "https://www.bbc.com/marathi/articles/ckj055591d7mo?at_medium=RSS&at_campaign=rss",
@@ -390,16 +440,6 @@
    "language": "mr",
    "published": "2026-12-18T11:04:02+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2641/live/bbe59120-facd-11f1-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-   "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went thereRobert F Kennedy Jr flew to Samoa in 2019 as part...",
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-18T11:00:06+00:00",
-   "image": "https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=47af7a24c369f5a67c6540e1e041bfa5"
   },
   {
    "title": "चीनमधील लोकांसाठी व्हीडिओ गेम खेळून पैसे कमावतात आफ्रिकेतील तरुण; पण चूक झाली तर शिक्षा?",
@@ -425,8 +465,8 @@
    "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
+   "source": "BBC Business",
+   "category": "Business",
    "language": "en",
    "published": "2026-12-18T10:28:56+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg"
@@ -702,16 +742,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg"
   },
   {
-   "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-   "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with...",
-   "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-17T16:38:44+00:00",
-   "image": "https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608"
-  },
-  {
    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
    "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
@@ -742,16 +772,6 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d03/live/fde0b140-fa1e-11f1-a380-ff5aea4ad335.jpg"
   },
   {
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-17T14:04:59+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg"
-  },
-  {
    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
@@ -780,16 +800,6 @@
    "language": "mr",
    "published": "2026-12-17T11:24:06+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/32a1/live/3a008460-fa0c-11f1-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-   "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possessionPerched above Castries, St Lucia’s capital, and wrapped in lush green foliage,...",
-   "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-17T11:00:40+00:00",
-   "image": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d"
   },
   {
    "title": "A company has been hacked and my data has been stolen - what should I do?",
@@ -1020,16 +1030,6 @@
    "language": "en",
    "published": "2026-12-15T00:31:52+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg"
-  },
-  {
-   "title": "Morocco appoints first ambassador to Israel to deepen ties",
-   "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new governmentMorocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal...",
-   "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-14T22:54:23+00:00",
-   "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4"
   },
   {
    "title": "Should India's bank customers be worried about their money?",
