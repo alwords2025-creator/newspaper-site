@@ -1,15 +1,165 @@
 {
- "updated": "2026-12-19T22:45:01.143658+00:00",
+ "updated": "2026-12-20T01:39:43.250446+00:00",
  "stories": [
   {
-   "title": "गिल-कोहली के शतकों से भारत ने श्रीलंका को 9 विकेट से हराया, 2-1 से जीती सिरीज़",
-   "summary": "312 रनों के लक्ष्य का पीछा करने उतरी भारतीय टीम को रोहित शर्मा के रूप में पहला झटका लगा. इसके बाद कप्तान शुभमन गिल और विराट कोहली के बीच शानदार साझेदारी हुई. दोनों ने मिलकर 273 रन जोड़े.",
-   "link": "https://www.bbc.co.uk/hindi/live/cke898401r7vt?at_medium=RSS&at_campaign=rss",
+   "title": "इसराइल में आइज़नकोट सरकार के ख़िलाफ़ प्रदर्शन हिंसक हुआ, 29 पुलिसकर्मी घायल",
+   "summary": "पिछले हफ़्ते संसद में हुए मतदान के बाद प्रधानमंत्री पद से हटाए गए बिन्यामिन नेतन्याहू ने प्रदर्शन जारी रखने की अपील की है.",
+   "link": "https://www.bbc.co.uk/hindi/live/cmlywye08wpet?at_medium=RSS&at_campaign=rss",
    "source": "BBC Hindi",
    "category": "Hindi",
    "language": "hi",
-   "published": "2026-12-19T22:45:00.878721+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c62d/live/b3bad110-fbc5-11f1-9370-d5018922a27d.jpg"
+   "published": "2026-12-20T01:39:42.972801+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8fe/live/ede0c700-fc15-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+   "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+   "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-20T00:51:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01a4/live/08460d70-fa37-11f1-9ac5-d55a3ed42023.jpg"
+  },
+  {
+   "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-20T00:49:44+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png"
+  },
+  {
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-20T00:40:33+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg"
+  },
+  {
+   "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+   "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+   "source": "NPR Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-20T00:38:41+00:00",
+   "image": ""
+  },
+  {
+   "title": "'We have some good memories together': Hazlewood opens up on his bond with Kohli",
+   "summary": "Josh Hazlewood says two IPL seasons alongside Virat Kohli at RCB have changed how he remembers their international rivalry. He now recalls their time as teammates more often than their battles on the field. Australia...",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/we-have-some-good-memories-together-josh-hazlewood-opens-up-on-his-evolving-bond-with-virat-kohli/articleshow/136877294.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-20T00:30:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136877603,imgsize-78472.cms"
+  },
+  {
+   "title": "Iowa mum moved $50k to son's account a week before death; court backs transfer",
+   "summary": "An Iowa appeals court has upheld Ruth Needham’s $50,000 transfer naming her son, Michael Needham, as beneficiary, despite her daughter Rita DeLorenzo’s challenge. Ruth moved the funds before her death in December 2021,...",
+   "link": "https://timesofindia.indiatimes.com/world/us/an-iowa-mother-transferred-50000-from-an-account-meant-for-both-children-into-one-naming-only-her-son-a-week-before-she-died-her-daughter-challenged-the-move-but-appeals-judges-have-upheld-the-transfer/articleshow/136859528.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-20T00:25:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136859637,imgsize-834639.cms"
+  },
+  {
+   "title": "BCCI, CM rural roads scheme accounts hit as Rs 92.5 cr stolen from Bank of Maharashtra",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/city/pune/bank-of-maharashtra-loses-rs-92-5-crore-in-cybersecurity-attack/articleshow/136884855.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-20T00:21:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136887880,imgsize-76948.cms"
+  },
+  {
+   "title": "Shubman Gill scripts history, becomes first batter to achieve unprecedented ODI feat",
+   "summary": "Shubman Gill set an ODI record in 2026, scoring three innings of at least 150 runs. His unbeaten 172 against Sri Lanka secured India’s nine-wicket victory in the decider. He also made 154 against Afghanistan and an...",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/shubman-gill-scripts-history-becomes-first-batter-to-achieve-unprecedented-odi-feat/articleshow/136881501.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-20T00:20:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136881654,imgsize-428815.cms"
+  },
+  {
+   "title": "NY official faced charge over 10-minute plumbing job; city settles for $250k",
+   "summary": "A New York city has approved a $250,000 settlement with former public works commissioner Jason Golub, who faced an official misconduct charge after a municipal plumber briefly worked on his kitchen sink during office...",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-new-york-official-faced-a-criminal-charge-after-a-municipal-plumber-spent-10-minutes-clearing-his-kitchen-sink-during-work-hours-the-charge-was-dismissed-and-the-city-has-approved-a-250000-settlement/articleshow/136870557.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-20T00:20:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136870808,imgsize-128488.cms"
+  },
+  {
+   "title": "Discovering birdsong's secret language during my painful year",
+   "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+   "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-20T00:17:49+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Police officers injured as Israel anti-government protests turn violent",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-20T00:05:23+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg"
+  },
+  {
+   "title": "Virginia woman's lawyer paid $750 a week late; court upholds inheritance loss",
+   "summary": "Virginia’s appeals court upheld a default judgment that cost Keyunta LeGrande her inheritance after her lawyer paid a required fee late. Following her father Garland’s death in a 2023 house fire, his mother presented a...",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-virginia-woman-challenged-a-copy-of-her-fathers-will-after-he-died-in-a-house-fire-her-lawyer-delivered-a-court-ordered-750-payment-seven-days-late-and-appeals-judges-have-upheld-the-loss-of-her-inheritance/articleshow/136853976.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-19T23:25:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136854591,imgsize-1344255.cms"
+  },
+  {
+   "title": "Briefings against King over Lords plan must stop, says No 10",
+   "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-19T23:21:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg"
+  },
+  {
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-19T23:05:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
+  },
+  {
+   "title": "Pakistan's claim of ‘unarmed civilian’ being shot on border false: BSF",
+   "summary": "A dispute over a fatal border encounter near Ferozepur intensified after the BSF challenged Pakistan’s account of events on December 17. The force said the man was armed and carrying ammunition and drugs when he crossed...",
+   "link": "https://timesofindia.indiatimes.com/india/pakistans-claim-of-unarmed-civilian-being-shot-on-border-false-bsf/articleshow/136887314.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-19T22:48:21+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136887317,imgsize-461344.cms"
   },
   {
    "title": "King's Christmas message to come from Highgrove for first time",
@@ -32,26 +182,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "Madison Huang tries to steady the ship after her dad’s scandal",
-   "summary": "At Nvidia, Madison Huang’s position now reaches beyond marketing and event planning: she handles public messaging, approves her father’s images, and acts as a link to him. Staff accounts of her rise vary, ranging from...",
-   "link": "https://timesofindia.indiatimes.com/world/us/madison-huang-tries-to-steady-the-ship-after-her-dads-scandal/articleshow/136884978.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-19T20:44:10+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136885048,imgsize-59952.cms"
-  },
-  {
-   "title": "7 die in clashes between Awami supporters & security personnel",
-   "summary": "Police and Awami League activists clashed in Gopalganj and Madaripur on Saturday, leaving seven people dead. Reports put injuries at about 60 amid violence linked to the banned party’s lockdown programme. Three people...",
-   "link": "https://timesofindia.indiatimes.com/world/south-asia/7-die-in-clashes-between-awami-supporters-security-personnel/articleshow/136884976.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-19T20:39:39+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136885029,imgsize-92228.cms"
-  },
-  {
    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
@@ -62,34 +192,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
   },
   {
-   "title": "Can’t claim maintenance after brief live-in, says Supreme Court",
-   "summary": "In clarifying maintenance claims, the Supreme Court distinguished enduring partnerships from short-lived cohabitation: a brief live-in arrangement alone does not create marriage rights or support obligations. A woman...",
-   "link": "https://timesofindia.indiatimes.com/india/cant-claim-maintenance-after-brief-live-in-says-supreme-court/articleshow/136884975.cms",
+   "title": "Time to prepare a different kind of military: CDS Gen NS Raja Subramani",
+   "summary": "At a defence conclave, CDS NS Raja Subramani urged India to strengthen military and societal systems for future wars, arguing that nations quick to absorb, adapt and deploy technology gain an advantage. Delegates...",
+   "link": "https://timesofindia.indiatimes.com/defence/news/time-to-prepare-a-different-kind-of-military-cds-gen-ns-raja-subramani/articleshow/136884731.cms",
    "source": "Times of India",
    "category": "India",
    "language": "en",
-   "published": "2026-12-19T20:37:17+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136885021,imgsize-65894.cms"
-  },
-  {
-   "title": "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
-   "summary": "Prime Minister Narendra Modi invoked the Avengers on Saturday to frame his government’s record as a response to persistent national challenges. A social media carousel highlighted Naxalism, terrorism, extreme poverty...",
-   "link": "https://timesofindia.indiatimes.com/india/pm-modi-taps-avengers-doomsday-buzz-to-pitch-govt-report-card/articleshow/136884973.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-19T20:34:25+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136885006,imgsize-67782.cms"
-  },
-  {
-   "title": "After FIR on Sonia Gandhi, Congress cries ‘vendetta’, BJP slams ‘vote chori’",
-   "summary": "The BJP challenged Rahul Gandhi’s vote-theft accusations and asked Sonia Gandhi to explain her electoral-roll entry before she became an Indian citizen. BJP spokesperson Patra cited a roll listing her alongside Rajiv...",
-   "link": "https://timesofindia.indiatimes.com/india/explain-how-sonia-gandhi-was-in-voters-list-before-she-became-citizen-bjp-to-congress/articleshow/136884728.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-19T20:16:27+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136884893,imgsize-106840.cms"
+   "published": "2026-12-19T20:20:52+00:00",
+   "image": "https://static.toiimg.com/photo/msid-136884932,imgsize-1238615.cms"
   },
   {
    "title": "Those seriously hurt in road crashes to get Rs 1 lakh interim aid",
@@ -100,26 +210,6 @@
    "language": "en",
    "published": "2026-12-19T20:12:44+00:00",
    "image": "https://static.toiimg.com/photo/msid-136884877,imgsize-147504.cms"
-  },
-  {
-   "title": "India & France in talks for Emmanuel Macron visit in February",
-   "summary": "French President Emmanuel Macron may visit India in February 2027, though officials say plans remain unconfirmed. The trip would be his fifth and could be his last before France’s presidential election. During his...",
-   "link": "https://timesofindia.indiatimes.com/india/india-france-in-talks-for-emmanuel-macron-visit-in-february/articleshow/136884723.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-19T20:12:20+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136884872,imgsize-39570.cms"
-  },
-  {
-   "title": "25 years on, equal relief to 2 women claiming to be dead man’s wife",
-   "summary": "Seeking to end a dispute that had lasted 25 years after Nagaraju’s death, the Supreme Court directed the university to split his pension, provident fund and gratuity equally between two women. Invoking Article 142, the...",
-   "link": "https://timesofindia.indiatimes.com/india/25-years-on-equal-relief-to-2-women-claiming-to-be-dead-mans-wife/articleshow/136884725.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-19T19:57:38+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136884828,imgsize-299642.cms"
   },
   {
    "title": "FIR against Sonia Gandhi over her ‘illegal inclusion’ as voter",
@@ -202,16 +292,6 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97ad/live/d48d4ea0-fb97-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-   "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-   "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-19T13:17:05+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc17/live/9543e470-fbab-11f1-9e45-9b61e08bd868.jpg"
-  },
-  {
    "title": "सोनिया गांधी के ख़िलाफ़ एफ़आईआर दर्ज करने का आदेश, कपिल सिब्बल ने उठाए सवाल- क्या फ़ॉर्म 6 भरा था?",
    "summary": "नागरिकता मामले में सोनिया गांधी के ख़िलाफ़ शिकायत विकास त्रिपाठी नाम के एक व्यक्ति ने दर्ज कराई थी. कांग्रेस का आरोप है कि दिल्ली पुलिस ने सोनिया गांधी के ख़िलाफ़ बीजेपी के एक पदाधिकारी की निजी शिकायत के मामले में एक...",
    "link": "https://www.bbc.com/hindi/articles/cjg464ndqpkno?at_medium=RSS&at_campaign=rss",
@@ -220,16 +300,6 @@
    "language": "hi",
    "published": "2026-12-19T12:53:26+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2829/live/f1ab7820-fba8-11f1-9e45-9b61e08bd868.jpg"
-  },
-  {
-   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-19T12:37:58+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg"
   },
   {
    "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
@@ -302,16 +372,6 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f8c9/live/8b244610-f86d-11f1-9530-a1ac7bb3bb16.jpg"
   },
   {
-   "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-   "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
-   "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-19T10:21:20+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg"
-  },
-  {
    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
    "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
@@ -372,7 +432,7 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cedb/live/59752f40-fb55-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "सोने की 65 टन सिल्लियां: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार",
+   "title": "65 टन सोना: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार",
    "summary": "न्यूयॉर्क टाइम्स की एक खोजी रिपोर्ट के मुताबिक़, ईरान सोने का इस्तेमाल अमेरिका के दबाव और प्रतिबंधों से निपटने के लिए कर रहा है. जनवरी 2025 से अगस्त 2026 के बीच क़रीब 65 टन सोना ईरान पहुंचा. इनकी क़ीमत 5.8 अरब डॉलर से...",
    "link": "https://www.bbc.com/hindi/articles/c6z9d9knpj78o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Hindi",
@@ -390,16 +450,6 @@
    "language": "mr",
    "published": "2026-12-19T06:07:13+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe73/live/619057e0-fb6e-11f1-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-   "summary": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
-   "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-19T05:57:02+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8894/live/51f31ec0-fa3e-11f1-857b-116d6e26972c.png"
   },
   {
    "title": "Palantir CEO Alex Karp says he can spot future 'Mafia' members in 2 minutes",
@@ -452,24 +502,14 @@
    "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828"
   },
   {
-   "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-   "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-   "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
+   "title": "Tech Now",
+   "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "category": "Technology",
    "language": "en",
-   "published": "2026-12-19T01:13:58+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg"
-  },
-  {
-   "title": "You love your partner, but whose family gets you for Christmas?",
-   "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
-   "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-19T01:09:04+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12e4/live/b3be3f60-fbb8-11f1-857b-116d6e26972c.jpg"
+   "published": "2026-12-19T01:00:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptymky.jpg"
   },
   {
    "title": "A little boy's thank you letter takes this Indian film to Oscars",
@@ -480,16 +520,6 @@
    "language": "en",
    "published": "2026-12-19T00:01:55+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
-   "summary": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
-   "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-19T00:00:00+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/830ca1a0-fb4e-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
@@ -762,16 +792,6 @@
    "image": ""
   },
   {
-   "title": "Anthropic IPO gives America its new richest self-made woman, to donate 80% of her wealth",
-   "summary": "Daniela Amodei's fortune rose after Anthropic listed, making her America's richest self-made woman, according to estimates. Anthropic listed in November 2026 at $1.5 trillion, and its market value later exceeded $1.7...",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-17T17:35:54+00:00",
-   "image": "https://static.toiimg.com/photo/msid-136829736,imgsize-291808.cms"
-  },
-  {
    "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
    "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
    "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
@@ -922,16 +942,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg"
   },
   {
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "category": "Technology",
-   "language": "en",
-   "published": "2026-12-17T02:23:09+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg"
-  },
-  {
    "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
    "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
    "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
@@ -940,16 +950,6 @@
    "language": "en",
    "published": "2026-12-17T01:42:43+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f4/live/d956aca0-f91d-11f1-82c0-4df17a7fd7e0.jpg"
-  },
-  {
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "category": "Technology",
-   "language": "en",
-   "published": "2026-12-17T01:19:32+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg"
   },
   {
    "title": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
@@ -980,16 +980,6 @@
    "language": "en",
    "published": "2026-12-16T16:31:39+00:00",
    "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=17388c6b9c39b3031b43851020b7d583"
-  },
-  {
-   "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-   "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-   "source": "NPR Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-16T11:00:00+00:00",
-   "image": ""
   },
   {
    "title": "Baker becomes IPL's most expensive England player",
@@ -1120,6 +1110,16 @@
    "language": "en",
    "published": "2026-12-01T20:30:00+00:00",
    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg"
+  },
+  {
+   "title": "Tech Life",
+   "summary": "Experts from around the world plot the progress of AI development every five years.",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "category": "Technology",
+   "language": "en",
+   "published": "2026-11-24T21:00:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppq4sx.jpg"
   },
   {
    "title": "योगी आदित्यनाथ के 1.27 करोड़ हिंदू वोटर ग़ायब होने के दावे और निर्वाचन आयोग के जवाब पर विपक्ष हमलावर",
