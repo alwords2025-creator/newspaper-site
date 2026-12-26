@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:45:33.542695+00:00",
+ "updated": "2026-12-26T00:52:33.999230+00:00",
  "stories": [
   {
    "title": "मेघालय की कोयला खदान में विस्फोट, कम से कम पांच लोगों की मौत",
@@ -8,58 +8,188 @@
    "source": "BBC Hindi",
    "category": "Hindi",
    "language": "hi",
-   "published": "2026-12-25T20:45:33.162652+00:00",
+   "published": "2026-12-26T00:52:33.606328+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2df2/live/ebdc4a40-0090-11f2-bb99-e9578d40c909.jpg"
   },
   {
-   "title": "US tax credit curbs could affect several H-1B visa holders; lawsuit challenges IRS rule",
+   "title": "Pak keeper who fled to London mid-series due to death threats announces retirement",
+   "summary": "Haider, 40, was at the centre of a controversy in 2010 when he left the Pakistan team before the final ODI against South Africa in Dubai and travelled to London.",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-wicketkeeper-who-abandoned-team-fled-to-london-mid-series-due-to-alleged-death-threats-now-retires-from-cricket/articleshow/137042467.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T00:30:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137042722,imgsize-63256.cms"
+  },
+  {
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "category": "Technology",
+   "language": "en",
+   "published": "2026-12-26T00:15:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg"
+  },
+  {
+   "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+   "summary": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T00:07:34+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg"
+  },
+  {
+   "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+   "summary": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+   "source": "NPR Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-26T00:01:13+00:00",
+   "image": ""
+  },
+  {
+   "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+   "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T00:00:55+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg"
+  },
+  {
+   "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+   "summary": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T00:00:32+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+   "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+   "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T00:00:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5aff/live/4965d350-fd5a-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+   "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+   "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T00:00:17+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89bf/live/4b8ef2b0-ffbc-11f1-a578-fdf7a44aa0ac.jpg"
+  },
+  {
+   "title": "New Jersey woman used mother's $180k to buy home; court upholds order to sell",
+   "summary": "Carolyn Lee’s will left 80 percent of her estate to Lynne and 20 percent to her granddaughters. In 2020, Lynne used $180,000 from her mother’s account to buy a townhouse titled in her name, though Carolyn never lived...",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-daughter-used-180000-of-her-mothers-money-to-buy-a-retirement-townhouse-but-put-the-title-in-her-own-name-judges-have-upheld-an-order-to-sell-it-for-the-benefit-of-four-granddaughters/articleshow/137009470.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-25T23:30:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137009611,imgsize-2369741.cms"
+  },
+  {
+   "title": "Toronto man struggled to pay bills in India; his app has nearly 150,000 users",
+   "summary": "Beacon began as a guide for immigrants and has expanded into a payments app with 150,000 customers. Users can open Canadian accounts and send money to India via UPI IDs. After Phase I, Beacon announced plans to seek a...",
+   "link": "https://timesofindia.indiatimes.com/world/canada/an-indian-origin-man-in-toronto-struggled-to-pay-his-familys-bills-in-india-aditya-mhatre-co-founded-an-app-that-now-has-nearly-150000-customers-and-has-taken-its-first-step-towards-becoming-a-canadian-bank/articleshow/137038364.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-25T23:25:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137038471,imgsize-39724.cms"
+  },
+  {
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-25T23:21:36+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
+  },
+  {
+   "title": "4 habits to help children aged 7-12 perform better in studies and sports",
+   "summary": "Hitesh Mathur outlines four habits to help children aged seven to twelve learn and perform well. He emphasizes sufficient sleep and balanced meals with protein, iron, zinc, choline and omega-three. He also recommends an...",
+   "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/parenting-coach-shares-4-habits-every-parent-of-children-aged-7-12-should-follow-for-better-academic-and-sports-performance-they-need-more-than-tuition-to-perform-better/articleshow/137013846.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-25T23:20:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137015202,imgsize-545854.cms"
+  },
+  {
+   "title": "Sheikh Hasina set to return on Dec 28, Bangladesh on high alert",
    "summary": "",
-   "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/us-tax-credit-curbs-could-affect-several-h-1b-visa-holders-lawsuit-challenges-irs-rule/articleshow/137048946.cms",
+   "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-set-to-return-on-dec-28-bangladesh-on-high-alert/articleshow/137050817.cms",
    "source": "Times of India",
    "category": "India",
    "language": "en",
-   "published": "2026-12-25T20:36:15+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137048947,imgsize-77651.cms"
+   "published": "2026-12-25T23:01:51+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137050895,imgsize-171076.cms"
   },
   {
-   "title": "Scottish landlady said she lived with tenant; tribunal orders her to pay £1,500",
-   "summary": "Lorna Dunlop was ordered to pay £1,500 after failing to protect Inede’s £750 deposit under their January 2024 agreement. She claimed resident-landlord status, but evidence showed she lived mainly in Oxfordshire and...",
-   "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-landlady-said-she-lived-in-the-house-where-she-rented-out-a-room-so-she-did-not-need-to-protect-his-750-deposit-a-tribunal-found-she-visited-about-once-a-month-and-ordered-her-to-pay-him-1500/articleshow/137039145.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T20:30:00+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137039230,imgsize-141119.cms"
-  },
-  {
-   "title": "1803 letters from Australia-bound ship found unopened after 210 years",
-   "summary": "A German historian has rediscovered 98 letters written in 1803 by convicts and crew aboard HMS Calcutta, which was travelling to establish a settlement at Port Phillip in Australia. The correspondence never reached its...",
-   "link": "https://timesofindia.indiatimes.com/world/australia/convicts-and-crew-on-a-ship-bound-for-australia-wrote-home-in-1803-but-the-letters-never-arrived-a-historian-found-them-unopened-210-years-later-and-one-of-the-98-has-deliberately-been-left-sealed/articleshow/137033573.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T20:25:00+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137033784,imgsize-93444.cms"
-  },
-  {
-   "title": "Russian humanoid robot drops shovel and walks away from snow-clearing job",
-   "summary": "In Saratov, robot Syoma’s snow-clearing outing became a curiosity: footage showed it working outside, then walking away, while an employee tried to bring it back. The Volga Store shared clips on December 15 and 17,...",
-   "link": "https://timesofindia.indiatimes.com/etimes/trending/russian-humanoid-robot-drops-shovel-and-walks-away-from-snow-clearing-job-as-freezing-temperatures-take-a-toll-netizens-ask-its-hard-out-being-human-aint-it-johnny/articleshow/137011584.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T20:20:00+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137011705,imgsize-380285.cms"
-  },
-  {
-   "title": "NEET-PG merit-based entry on table amid 20k vacancies",
+   "title": "5.5-magnitude earthquake strikes Indonesia",
    "summary": "",
-   "link": "https://timesofindia.indiatimes.com/india/neet-pg-merit-based-entry-on-table-amid-20k-vacancies/articleshow/137048911.cms",
+   "link": "https://timesofindia.indiatimes.com/world/rest-of-world/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/articleshow/137050863.cms",
    "source": "Times of India",
    "category": "India",
    "language": "en",
-   "published": "2026-12-25T20:13:32+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137048918,imgsize-81095.cms"
+   "published": "2026-12-25T22:55:03+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137050873,imgsize-796075.cms"
+  },
+  {
+   "title": "Faith leaders warn AI personhood would harm society",
+   "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+   "source": "NPR Technology",
+   "category": "Technology",
+   "language": "en",
+   "published": "2026-12-25T22:23:20+00:00",
+   "image": ""
+  },
+  {
+   "title": "J&K influencer held for fake blasphemy clip",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/india/jk-influencer-held-for-fake-blasphemy-clip/articleshow/137050752.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-25T22:14:26+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137050765,imgsize-901002.cms"
+  },
+  {
+   "title": "Pakistan shuts Al Jazeera office over coverage of Reko Diq mine attack",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-shuts-al-jazeera-office-over-coverage-of-reko-diq-mine-attack-in-balochistan/articleshow/137049008.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-25T21:55:51+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137050784,imgsize-150282.cms"
+  },
+  {
+   "title": "Akhilesh pitches for ‘Ahir PM’, day after Rahul’s ‘I don’t care’ remark",
+   "summary": "Congress: Rahul is popular choice, no room for anyone else",
+   "link": "https://timesofindia.indiatimes.com/india/akhilesh-pitches-for-ahir-pm-day-after-rahuls-i-dont-care-remark/articleshow/137049048.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-25T21:23:42+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137049068,imgsize-89976.cms"
   },
   {
    "title": "NTA introduces lifetime registration for its exams",
@@ -70,26 +200,6 @@
    "language": "en",
    "published": "2026-12-25T20:08:35+00:00",
    "image": "https://static.toiimg.com/photo/msid-137048900,imgsize-112316.cms"
-  },
-  {
-   "title": "JEE-M aspirants who opt out by Dec 28 will get 80% fee refund",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/india/jee-m-aspirants-who-opt-out-by-dec-28-will-get-80-fee-refund/articleshow/137048873.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T19:58:22+00:00",
-   "image": "https://static.toiimg.com/photo/msid-47529300.cms"
-  },
-  {
-   "title": "India seeks Bangladesh nod to move 8 stranded freight trains; further loading suspended",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/india/india-seeks-bangladesh-nod-to-move-8-stranded-freight-trains-further-loading-suspended/articleshow/137048342.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T18:48:23+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137048377,imgsize-224970.cms"
   },
   {
    "title": "Strictly Come Dancing crowns its Christmas champions",
@@ -110,16 +220,6 @@
    "language": "en",
    "published": "2026-12-25T17:42:42+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "title": "It’s official! Bharat Forge-led consortium confirms getting Rs 15k crore AMCA project",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T17:37:07+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137046914,imgsize-85318.cms"
   },
   {
    "title": "नसीरुद्दीन शाह ने 'धुरंधर' पर बयान से बढ़े विवाद के बीच लिखा, 'सर काटते थे कभी शहंशाह...'",
@@ -220,26 +320,6 @@
    "language": "hi",
    "published": "2026-12-25T13:11:44+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba50/live/4648c350-0064-11f2-a06d-cf1182b337bc.jpg"
-  },
-  {
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T13:03:48+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "US doubles EB-1 green card processing time: What it means for Indians",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/world/us/us-doubles-eb-1-green-card-processing-time-why-indian-professionals-may-face-longer-waits/articleshow/137040768.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T12:42:43+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137040886,imgsize-640793.cms"
   },
   {
    "title": "H-1B approvals and denial rates for Amazon, Google, TCS, Infosys, Tesla & 20 others",
@@ -352,26 +432,6 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg"
   },
   {
-   "title": "The 26 best sports photos of 2026 - and the stories behind them",
-   "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-   "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T08:35:33+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea40/live/aa0300b0-0094-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
-   "summary": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T08:31:12+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae5d/live/bb007490-ffec-11f1-83aa-1be806eb3ef7.png"
-  },
-  {
    "title": "लादेन आणि शीख समुदायाबाबतच्या वक्तव्यामुळं कॅनडातील भारताचे उच्चायुक्त वादात, असं आहे प्रकरण",
    "summary": "कॅनडातील भारताचे उच्चायुक्त दिनेश पटनायक यांनी शीख समुदायाच्या पेहरावाचा संदर्भ देताना ओसामा बिन लादेनचा उल्लेख केल्यामुळे वाद निर्माण झाला आहे.",
    "link": "https://www.bbc.com/marathi/articles/cw622jym3qjzo?at_medium=RSS&at_campaign=rss",
@@ -380,16 +440,6 @@
    "language": "mr",
    "published": "2026-12-25T07:05:09+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b72/live/60870430-000e-11f2-9625-7f4c074f6d4a.jpg"
-  },
-  {
-   "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
-   "summary": "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins",
-   "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T06:03:59+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10ef/live/440ed3d0-feee-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "स्काऊट ओपी : बिग बॉस शोमध्ये किंवा बाहेर आल्यानंतरही यामुळं होत आहे गेमरची चर्चा",
@@ -420,26 +470,6 @@
    "language": "mr",
    "published": "2026-12-25T03:09:59+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg"
-  },
-  {
-   "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-   "summary": "How much attention did you pay to what happened in the world between January and March 2026?",
-   "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T01:25:04+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bfe/live/88fc3710-f94b-11f1-a177-cdd300155b36.jpg"
-  },
-  {
-   "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-   "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T00:02:53+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
@@ -1002,16 +1032,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
   },
   {
-   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-   "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-   "source": "NPR Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-21T10:00:00+00:00",
-   "image": ""
-  },
-  {
    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
    "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
    "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
@@ -1020,16 +1040,6 @@
    "language": "en",
    "published": "2026-12-21T00:12:22+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "category": "Technology",
-   "language": "en",
-   "published": "2026-12-20T00:40:33+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg"
   },
   {
    "title": "A little boy's thank you letter takes this Indian film to Oscars",
