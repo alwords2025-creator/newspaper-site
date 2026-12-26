@@ -1,25 +1,245 @@
 {
- "updated": "2026-12-26T00:52:33.999230+00:00",
+ "updated": "2026-12-26T06:57:34.137657+00:00",
  "stories": [
   {
-   "title": "मेघालय की कोयला खदान में विस्फोट, कम से कम पांच लोगों की मौत",
-   "summary": "मेघालय के पूर्वी जयंतिया हिल्स जिले में स्थित एक अवैध 'रैट-होल' कोयला खदान में गुरुवार की शाम को हुए एक धमाके में कम से कम पांच लोगों की मरने की खबर है.",
-   "link": "https://www.bbc.co.uk/hindi/live/cklyy253glpgt?at_medium=RSS&at_campaign=rss",
+   "title": "जम्मू-कश्मीर: बांदीपोरा में आए हिमस्खलन में तीन की मौत, एक बच्ची लापता",
+   "summary": "बांदीपोरा की डिप्टी कमिश्नर इंदु कंवल चिब ने सड़क संपर्क बहाल करने और बचाव एवं राहत कार्यों में तेज़ी लाने के लिए प्रशासन, पुलिस और सेना के अधिकारियों के साथ देर रात बैठक की.",
+   "link": "https://www.bbc.co.uk/hindi/live/ck3wwe49y4gjt?at_medium=RSS&at_campaign=rss",
    "source": "BBC Hindi",
    "category": "Hindi",
    "language": "hi",
-   "published": "2026-12-26T00:52:33.606328+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2df2/live/ebdc4a40-0090-11f2-bb99-e9578d40c909.jpg"
+   "published": "2026-12-26T06:57:33.898570+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/452e/live/d3d88f10-00f1-11f2-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Pak keeper who fled to London mid-series due to death threats announces retirement",
-   "summary": "Haider, 40, was at the centre of a controversy in 2010 when he left the Pakistan team before the final ODI against South Africa in Dubai and travelled to London.",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-wicketkeeper-who-abandoned-team-fled-to-london-mid-series-due-to-alleged-death-threats-now-retires-from-cricket/articleshow/137042467.cms",
+   "title": "Retired Australian lawyer restores 4.5-hectare rainforest over 50 years",
+   "summary": "More than five decades ago, Stanwell Park resident Kieran Tapsell began clearing invasive weeds from community land. He removed lantana, senna and ochna, planted trees and encouraged natural regeneration. His work...",
+   "link": "https://timesofindia.indiatimes.com/world/australia/a-retired-lawyer-began-pulling-weeds-on-a-cleared-headland-near-his-australian-home-over-50-years-ago-and-today-the-4-5-hectare-patch-is-rare-littoral-rainforest-again-with-53-native-species-back-on-their-own/articleshow/137055049.cms",
    "source": "Times of India",
    "category": "India",
    "language": "en",
-   "published": "2026-12-26T00:30:00+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137042722,imgsize-63256.cms"
+   "published": "2026-12-26T06:29:22+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137055233,imgsize-1291537.cms"
+  },
+  {
+   "title": "From the UP playbook? West Bengal sees 8th police 'encounter' since July",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/india/from-the-up-playbook-west-bengal-sees-8th-police-encounter-since-july/articleshow/137055047.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T06:15:11+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137055179,imgsize-84138.cms"
+  },
+  {
+   "title": "Unlicensed betting sponsors to be banned from Premier League",
+   "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T06:07:10+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg"
+  },
+  {
+   "title": "'I can't accept anyway': Jofra Archer reveals why PSL teams can't sign him",
+   "summary": "Jofra Archer has denied reports of a lucrative three-year offer from Islamabad United, saying his INR 12.5 crore retention by Rajasthan Royals rules him out of the IPL-PSL debate. The Royals also appeared to mock the...",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-cant-accept-anyway-jofra-archer-reveals-why-psl-teams-cant-sign-him/articleshow/137053989.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T05:56:39+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137054730,imgsize-39418.cms"
+  },
+  {
+   "title": "'Ghar ki murgi daal barabar': Ex-Pakistan cricketer's blunt take on Babar Azam",
+   "summary": "Basit Ali criticised the PSL recruitment policy, saying pay concerns had risen after franchises signed players from abroad. He argued that Babar Azam and Mohammad Rizwan deserved recognition for contributions to the...",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/apne-ghar-ki-murgi-daal-barabar-ex-pakistan-cricketers-blunt-take-on-babar-azams-psl-treatment/articleshow/137054583.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T05:54:36+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137054727,imgsize-72670.cms"
+  },
+  {
+   "title": "'Coal mafia over workers' lives': Rahul slams BJP over Meghalaya mine blast",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/india/coal-mafia-over-workers-lives-rahul-slams-bjp-over-meghalaya-mine-blast-demands-arrests-of-mine-owners/articleshow/137054514.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T05:43:46+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137054594,imgsize-1070426.cms"
+  },
+  {
+   "title": "Why women apologise more than men, even when they have done nothing wrong",
+   "summary": "A 2010 study found women reported more apologies than men, while both apologised equally once they recognised an offense. Researchers suggested women may view routine actions as more serious and apology-worthy. Later...",
+   "link": "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-people-who-apologise-even-when-they-have-done-nothing-wrong-may-be-responding-to-social-expectations-a-study-published-in-psychological-science-examines-why-women-apologise-more-than-men/articleshow/137010597.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T05:35:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137019449,imgsize-91728.cms"
+  },
+  {
+   "title": "At least 14 die in retirement home fire in Brazil",
+   "summary": "Christmas Day blaze that injured eight others under investigation by local authoritiesAt least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government...",
+   "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T05:27:33+00:00",
+   "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=c2aef69d71e8a86607236bea3c900884"
+  },
+  {
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T05:23:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png"
+  },
+  {
+   "title": "Techie murder: Boyfriend's chilling confession to cops reveals where he dumped her head",
+   "summary": "Sanjay told police he had disposed of Swathi's head in Valankulam lake after allegedly murdering her in Coimbatore. Police in Goa and Tamil Nadu arrested Sanjay after Swathi's body was found near Singanallur on Thursday...",
+   "link": "https://timesofindia.indiatimes.com/city/coimbatore/mothers-phone-call-murder-confession-and-a-lake-search-boyfriend-reveals-where-he-dumped-coimbatore-techies-head/articleshow/137054058.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T05:18:41+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137054218,imgsize-112050.cms"
+  },
+  {
+   "title": "Japan's defence minister admits communication failures in soldier's death",
+   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T05:10:00+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg"
+  },
+  {
+   "title": "भारत-बांग्लादेश बॉर्डर पर गोपालगंज और बेनापोल-पेट्रापोल में क्या हालात हैं",
+   "summary": "बांग्लादेश की अपदस्थ प्रधानमंत्री शेख़ हसीना ने भारत से अपने देश लौटने की घोषणा की है. शुक्रवार को प्रतिबंधित अवामी लीग की ओर से बताया गया कि शेख़ हसीना बेनापोल लैंड पोर्ट के रास्ते बांग्लादेश आने की कोशिश करेंगी.",
+   "link": "https://www.bbc.com/hindi/articles/c6y99qx8x27xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-26T05:08:31+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b4e7/live/595620a0-005a-11f2-a018-bd4753dcd909.jpg"
+  },
+  {
+   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+   "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T04:59:12+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
+  },
+  {
+   "title": "सर्वात महागडा घटस्फोट? दक्षिण कोरियात  अब्जाधीश उद्योगपतीला घटस्फोटासाठी मोजावे लागणार 6500 कोटी",
+   "summary": "आर्थिक संपत्ती आणि कंपनीच्या मालकी हक्कावरून जवळपास नऊ वर्ष हा कायदेशीर वाद चालला होता. संपूर्ण दक्षिण कोरियामध्ये तो चर्चेचा विषय ठरला.",
+   "link": "https://www.bbc.com/marathi/articles/cwgkkxr0g75ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Marathi",
+   "category": "Marathi",
+   "language": "mr",
+   "published": "2026-12-26T04:50:48+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/872c/live/f3e2c6b0-00db-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?",
+   "summary": "एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गुजरात में संकेतों में 'सबको साथ लेकर चलने' की नसीहत दी है.",
+   "link": "https://www.bbc.com/hindi/articles/cqx22wnng4ryo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-26T04:25:40+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b4d/live/85c9ace0-007f-11f2-9fe4-03042059f9c8.jpg"
+  },
+  {
+   "title": "Rescuers search for survivors after deadly Ecuador landslides",
+   "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+   "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-26T03:50:18+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "इंग्लैंड के जो रूट, सचिन का यह रिकॉर्ड कब तोड़ सकते हैं?",
+   "summary": "जो रूट सचिन तेंदुलकर के रिकॉर्ड के क़रीब पहुँचने की दिशा में एक और क़दम बढ़ा चुके हैं. बीबीसी स्पोर्ट ने आकलन किया है कि इंग्लैंड के कप्तान टेस्ट क्रिकेट में सबसे ज़्यादा रन बनाने का रिकॉर्ड कब तोड़ सकते हैं.",
+   "link": "https://www.bbc.com/hindi/articles/cqn00x2re263o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-26T03:18:09+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b152/live/bbb81120-fd41-11f1-857b-116d6e26972c.png"
+  },
+  {
+   "title": "कोईम्बतूर : आयटी कंपनीत काम करणाऱ्या तरुणीची हत्या; संशयिताला गोव्यात कशी अटक झाली? पोलिसांनी काय सांगितलं?",
+   "summary": "तामिळनाडूच्या कोईम्बतूरमध्ये एका तरुणीचा शिरच्छेद करून हत्या करण्यात आली. या प्रकरणातील संशयिताला गोव्यात अटक करण्यात आल्याची माहिती पोलिसांनी दिली आहे.",
+   "link": "https://www.bbc.com/marathi/articles/c6pww2yv5zlgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Marathi",
+   "category": "Marathi",
+   "language": "mr",
+   "published": "2026-12-26T03:08:53+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a620/live/82d4a7d0-00d7-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Nvidia’s fears over Google’s AI chip rise may come true after $250 bn loss in one day",
+   "summary": "Google is broadening access to its tensor processing units (TPUs), selling chips to customers as it adds AI computing capacity and competes with Nvidia. The company introduced two processors and sped up its TPU launch...",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/almost-a-year-after-nvidia-lost-250-billion-in-one-day-to-a-google-deal-jensen-huangs-companys-fears-may-have-turned-out-to-be-true-despite-publicly-declaring-we-are-/articleshow/137052271.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T02:50:11+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137052277,imgsize-44312.cms"
+  },
+  {
+   "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+   "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T02:46:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Chandigarh local polls: BJP wins 6 wards, Congress bags 2, AAP leads in 1",
+   "summary": "Chandigarh Municipal Corporation election counting starts Saturday at 9:00 across nine centres. Postal and home ballots will be counted first, followed by ward-wise EVM results. CAPF and Chandigarh Police guard...",
+   "link": "https://timesofindia.indiatimes.com/city/chandigarh/chandigarh-municipal-corporation-results-today-bjp-aap-and-congress-in-contest-across-35-wards/articleshow/137051601.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-26T02:16:25+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137051883,imgsize-91968.cms"
+  },
+  {
+   "title": "शेख हसीना परतण्याच्या चर्चेवर बांगलादेशात नागरिकांमध्ये नेमकी काय चर्चा सुरू आहे?",
+   "summary": "79 वर्षांच्या शेख हसीना यांच्याबद्दल लोकांमध्ये तीव्र मतभेद आहेत. त्या बांगलादेशात परतल्यास मोठ्या प्रमाणात गोंधळ आणि हिंसाचार होण्याची भीती आहे. त्यांचे समर्थक त्या सुखरूप मायदेशी परताव्यात, अशी इच्छा व्यक्त करत आहेत....",
+   "link": "https://www.bbc.com/marathi/articles/cmwyy3lzl2xxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Marathi",
+   "category": "Marathi",
+   "language": "mr",
+   "published": "2026-12-26T01:56:43+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0f4/live/f002bbe0-0063-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "शेख़ हसीना की वापसी और पीएम तारिक़ रहमान की भारत यात्रा: भारत-बांग्लादेश के रिश्ते किस करवट लेंगे?",
+   "summary": "शेख़ हसीना की वापसी पर बांग्लादेश को भारत से क्या जवाब मिला है और क्या उनके मामले की दोबारा सुनवाई हो सकती है? बांग्लादेश के प्रधानमंत्री तारिक़ रहमान के भारत दौरे की क्या संभावना है और यह हसीना के मामले से कितना जुड़ा...",
+   "link": "https://www.bbc.com/hindi/articles/c8622wl4vk3qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Hindi",
+   "category": "Hindi",
+   "language": "hi",
+   "published": "2026-12-26T01:15:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea3d/live/66dcaf70-0071-11f2-853e-1fae30e9cc1d.jpg"
   },
   {
    "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -92,64 +312,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89bf/live/4b8ef2b0-ffbc-11f1-a578-fdf7a44aa0ac.jpg"
   },
   {
-   "title": "New Jersey woman used mother's $180k to buy home; court upholds order to sell",
-   "summary": "Carolyn Lee’s will left 80 percent of her estate to Lynne and 20 percent to her granddaughters. In 2020, Lynne used $180,000 from her mother’s account to buy a townhouse titled in her name, though Carolyn never lived...",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-daughter-used-180000-of-her-mothers-money-to-buy-a-retirement-townhouse-but-put-the-title-in-her-own-name-judges-have-upheld-an-order-to-sell-it-for-the-benefit-of-four-granddaughters/articleshow/137009470.cms",
+   "title": "Texas woman took kids to India to visit sick mother; court voids divorce decree",
+   "summary": "A Texas appeals court has overturned a divorce decree that gave a man custody of his four children and the family home after his wife was not properly served with court papers in India. The woman had taken the children...",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-texas-woman-took-her-four-children-to-india-in-2021-to-be-with-her-sick-mother-and-her-husband-filed-for-divorce-he-was-awarded-the-house-and-custody-but-judges-have-now-ruled-the-decree-void/articleshow/137005483.cms",
    "source": "Times of India",
    "category": "India",
    "language": "en",
-   "published": "2026-12-25T23:30:00+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137009611,imgsize-2369741.cms"
-  },
-  {
-   "title": "Toronto man struggled to pay bills in India; his app has nearly 150,000 users",
-   "summary": "Beacon began as a guide for immigrants and has expanded into a payments app with 150,000 customers. Users can open Canadian accounts and send money to India via UPI IDs. After Phase I, Beacon announced plans to seek a...",
-   "link": "https://timesofindia.indiatimes.com/world/canada/an-indian-origin-man-in-toronto-struggled-to-pay-his-familys-bills-in-india-aditya-mhatre-co-founded-an-app-that-now-has-nearly-150000-customers-and-has-taken-its-first-step-towards-becoming-a-canadian-bank/articleshow/137038364.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T23:25:00+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137038471,imgsize-39724.cms"
-  },
-  {
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T23:21:36+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
-  },
-  {
-   "title": "4 habits to help children aged 7-12 perform better in studies and sports",
-   "summary": "Hitesh Mathur outlines four habits to help children aged seven to twelve learn and perform well. He emphasizes sufficient sleep and balanced meals with protein, iron, zinc, choline and omega-three. He also recommends an...",
-   "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/parenting-coach-shares-4-habits-every-parent-of-children-aged-7-12-should-follow-for-better-academic-and-sports-performance-they-need-more-than-tuition-to-perform-better/articleshow/137013846.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T23:20:00+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137015202,imgsize-545854.cms"
-  },
-  {
-   "title": "Sheikh Hasina set to return on Dec 28, Bangladesh on high alert",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-set-to-return-on-dec-28-bangladesh-on-high-alert/articleshow/137050817.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T23:01:51+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137050895,imgsize-171076.cms"
-  },
-  {
-   "title": "5.5-magnitude earthquake strikes Indonesia",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/world/rest-of-world/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/articleshow/137050863.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T22:55:03+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137050873,imgsize-796075.cms"
+   "published": "2026-12-25T22:30:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137005869,imgsize-156754.cms"
   },
   {
    "title": "Faith leaders warn AI personhood would harm society",
@@ -162,54 +332,24 @@
    "image": ""
   },
   {
-   "title": "J&K influencer held for fake blasphemy clip",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/india/jk-influencer-held-for-fake-blasphemy-clip/articleshow/137050752.cms",
+   "title": "Thrown out at 1am in Canada, Gujarat woman accuses husband, in-laws of dowry harassment",
+   "summary": "An Ahmedabad woman accused her husband and in-laws of dowry harassment and domestic violence. She alleged he demanded airport money, made her repay Rs 10 lakh in loans and took her earnings. Her parents funded her move...",
+   "link": "https://timesofindia.indiatimes.com/city/ahmedabad/thrown-out-of-canada-home-at-1am-ahmedabad-woman-accuses-husband-in-laws-of-dowry-harassment/articleshow/137048214.cms",
    "source": "Times of India",
    "category": "India",
    "language": "en",
-   "published": "2026-12-25T22:14:26+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137050765,imgsize-901002.cms"
+   "published": "2026-12-25T22:06:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137052930,imgsize-88632.cms"
   },
   {
-   "title": "Pakistan shuts Al Jazeera office over coverage of Reko Diq mine attack",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-shuts-al-jazeera-office-over-coverage-of-reko-diq-mine-attack-in-balochistan/articleshow/137049008.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T21:55:51+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137050784,imgsize-150282.cms"
-  },
-  {
-   "title": "Akhilesh pitches for ‘Ahir PM’, day after Rahul’s ‘I don’t care’ remark",
-   "summary": "Congress: Rahul is popular choice, no room for anyone else",
-   "link": "https://timesofindia.indiatimes.com/india/akhilesh-pitches-for-ahir-pm-day-after-rahuls-i-dont-care-remark/articleshow/137049048.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T21:23:42+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137049068,imgsize-89976.cms"
-  },
-  {
-   "title": "NTA introduces lifetime registration for its exams",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/india/nta-introduces-lifetime-registration-for-its-exams/articleshow/137048881.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T20:08:35+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137048900,imgsize-112316.cms"
-  },
-  {
-   "title": "Strictly Come Dancing crowns its Christmas champions",
-   "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
-   "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+   "title": "Bruce Willis' wife calls for US dementia registry",
+   "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "category": "Top",
    "language": "en",
-   "published": "2026-12-25T18:38:38+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg"
+   "published": "2026-12-25T21:01:04+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc38/live/56375430-00f9-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -219,7 +359,7 @@
    "category": "Top",
    "language": "en",
    "published": "2026-12-25T17:42:42+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "नसीरुद्दीन शाह ने 'धुरंधर' पर बयान से बढ़े विवाद के बीच लिखा, 'सर काटते थे कभी शहंशाह...'",
@@ -232,51 +372,11 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/975e/live/588c2170-007c-11f2-864e-a71574aa93fe.jpg"
   },
   {
-   "title": "मुंबईचा 200 वर्षांचा वारसा जपणारं जेम्स फरेरा यांचं घर- खोताची वाडी",
-   "summary": "मुंबईच्या गिरगावाचं रूप आता झपाट्यानं बदलतंय. पण नव्या उभ्या राहणाऱ्या उंच इमारतींच्या सावलीत खोताची वाडी आजही जुना इतिहास साठवून ठेवते आहे.",
-   "link": "https://www.bbc.com/marathi/articles/cqkggz7lwx8yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Marathi",
-   "category": "Marathi",
-   "language": "mr",
-   "published": "2026-12-25T15:41:18+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2195/live/f91f5750-006e-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-   "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
-   "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T15:33:54+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-   "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-   "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T15:19:36+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg"
-  },
-  {
-   "title": "Watch: The King's Christmas message in full",
-   "summary": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-   "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-25T15:10:04+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d20/live/903105e0-008c-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
    "title": "China warns of global economic chaos over US chip law",
    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
+   "source": "BBC Business",
+   "category": "Business",
    "language": "en",
    "published": "2026-12-25T14:01:20+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
@@ -292,16 +392,6 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/244e/live/5edf9850-0067-11f2-857b-116d6e26972c.jpg"
   },
   {
-   "title": "भारत और क़तर के बीच अहम समझौता लागू, वहां की जेलों में बंद भारतीय क़ैदियों पर क्या होगा असर",
-   "summary": "भारत और क़तर के बीच 1973 में राजनयिक संबंध स्थापित हुए थे. खाड़ी सहयोग परिषद के देशों में विचाराधीन क़ैदियों सहित कुल 5,548 भारतीय क़ैदी हैं.",
-   "link": "https://www.bbc.com/hindi/articles/cvj66ze275wzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-25T13:52:48+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebc2/live/6441b0b0-005a-11f2-a018-bd4753dcd909.jpg"
-  },
-  {
    "title": "किंग: 'खान'दानाचा वारसा आणि नॉस्टॅल्जियाच्या जोरावर प्रेक्षकांना पुन्हा आकर्षित करण्याचा शाहरुखचा प्रयत्न",
    "summary": "देशातील अनेक पिढ्यांना प्रेम करायला शिकवणारा हा अभिनेता आता बिनधास्तपणे ॲक्शन आणि रक्तपात करताना दिसतो. पण हा त्याचा असाही काळ आहे, जेव्हा तो कोणतीही भूमिका साकारत असला, तरी प्रेक्षकांसाठी तो फक्त 'शाहरुख खानच' असतो.",
    "link": "https://www.bbc.com/marathi/articles/c6kgg9nedjrxo?at_medium=RSS&at_campaign=rss",
@@ -310,26 +400,6 @@
    "language": "mr",
    "published": "2026-12-25T13:16:49+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b4d3/live/df154ed0-0061-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "शेख़ हसीना की बांग्लादेश वापसी की नई तारीख़ का एलान, अवामी लीग ने लोगों से क्या अपील की",
-   "summary": "बांग्लादेश अवामी लीग ने अपने नेताओं, कार्यकर्ताओं और समर्थकों से शेख़ हसीना के स्वागत के लिए बड़ी संख्या में जुटने की अपील की है. पार्टी ने आम नागरिकों को भी शामिल होने का आह्वान किया गया है.",
-   "link": "https://www.bbc.com/hindi/articles/cqdrrd8z8vgjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-25T13:11:44+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba50/live/4648c350-0064-11f2-a06d-cf1182b337bc.jpg"
-  },
-  {
-   "title": "H-1B approvals and denial rates for Amazon, Google, TCS, Infosys, Tesla & 20 others",
-   "summary": "Amazon received 6,035 approvals for initial H-1B employment in FY 2026, leading 24 other major employers. Google more than doubled approvals, while Infosys, TCS, Apple and Tesla also recorded increases compared with FY...",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/approved-h-1b-visa-petitions-and-denial-rates-for-new-hirings-by-amazon-google-tcs-infosys-tesla-and-20-other-companies/articleshow/137041139.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T12:40:30+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137041201,imgsize-77651.cms"
   },
   {
    "title": "जॉर्जियातल्या सरोगसी बंदीनंतर भ्रूण वाचवण्यासाठी जोडप्यांची धडपड",
@@ -362,36 +432,6 @@
    "image": ""
   },
   {
-   "title": "अरुणाचल प्रदेश: भारत-चीन सीमा के पास गांवों में कैसे हैं हालात?",
-   "summary": "चीन के तिब्बत क्षेत्र से सटे भारत के दूर-दराज़ के एक सीमावर्ती इलाके में लोग कैसे रहते हैं? इन्हीं सवालों के जवाब तलाशने के लिए बीबीसी के जुगल पुरोहित और प्रभात कुमार अरुणाचल प्रदेश के अपर सुबनसिरी ज़िले के कई गांवों...",
-   "link": "https://www.bbc.com/hindi/watch/cw62242j8p8do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-25T11:25:52+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb60/live/e2c94a60-0046-11f2-acc4-81663a11fc37.jpg"
-  },
-  {
-   "title": "ख़तरनाक खदानों के अंदर ऐसे काम करती हैं महिलाएंः ग्राउंड रिपोर्ट",
-   "summary": "तेलंगाना में कुछ साल पहले तक महिलाओं को खदानों में काम करने की इजाज़त नहीं थी. मगर 2019 में नियमों में बदलाव किया गया और महिलाओं के लिए इस सेक्टर में करियर बनाने का रास्ता खुला.",
-   "link": "https://www.bbc.com/hindi/watch/c8wyy3xl6kn1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Hindi",
-   "category": "Hindi",
-   "language": "hi",
-   "published": "2026-12-25T11:17:30+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c858/live/c0391b40-0048-11f2-acc4-81663a11fc37.jpg"
-  },
-  {
-   "title": "Kevin O'Leary against US chip export ban to China; suggests which chips to allow",
-   "summary": "O’Leary cautioned that banning semiconductor exports to China could push Beijing to develop rival technologies. He supported selling older chips while safeguarding advanced processors, keeping China dependent on US...",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-does-not-agree-with-us-banning-chips-export-to-china-suggests-which-chips-companies-should-be-allowed-to-sell-says-america-needs-to-focus-its-attention-on-/articleshow/137039053.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-25T11:10:22+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137039096,imgsize-50562.cms"
-  },
-  {
    "title": "अटल बिहारी वाजपेयी : जेव्हा कम्युनिस्टांच्या मदतीने वाजपेयींनी मारले होते एका दगडात दोन पक्षी",
    "summary": "भाजपच्या सर्वोच्च नेत्यांमध्ये त्यांची गणना होते, पण याच वाजपेयींसाठी पंडित नेहरू श्रद्धास्थानी होते. ज्या इंदिरा गांधींवर वाजपेयींनी बांगलादेश युद्धानंतर स्तुतीसुमनं उधळली होती, त्यांच्याच आणीबाणीविरोधात वाजपेयींनी...",
    "link": "https://www.bbc.com/marathi/articles/cmq88v8nq05do?at_medium=RSS&at_campaign=rss",
@@ -412,16 +452,6 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/684a/live/4f52bdc0-0046-11f2-acc4-81663a11fc37.jpg"
   },
   {
-   "title": "दैत्य, शवपेट्या आणि अंतर्वस्त्रे: आश्चर्यचकित करणाऱ्या ख्रिसमस आणि नववर्षाच्या जगभरातील या आगळ्या-वेगळ्या परंपरा",
-   "summary": "जगभरात ख्रिसमसचा आनंद साजरा करण्याच्या काही विचित्र, सुंदर आणि खरोखरच भीतीदायक पद्धतीही आहेत. तुम्ही कदाचित यापूर्वी कधी ऐकलेही नसेल अशाच काही परंपरांविषयी जाणून घेऊया.",
-   "link": "https://www.bbc.com/marathi/articles/c6y00genlww8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Marathi",
-   "category": "Marathi",
-   "language": "mr",
-   "published": "2026-12-25T10:12:54+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08bb/live/bc9afb60-fe23-11f1-8a12-ff4890b186c7.jpg"
-  },
-  {
    "title": "5000 साल पुरानी नाव से लेकर बर्फ़ के नीचे दबी दुनिया:  इस साल की सात सबसे बड़ी वैज्ञानिक खोजें",
    "summary": "छोटे-छोटे कणों से लेकर पुराने जहाज़ों के मलबे तक, इस साल विज्ञान की दुनिया में हुई सात बड़ी खोजें कौन-सी हैं?",
    "link": "https://www.bbc.com/hindi/articles/cm799z7ngn8ro?at_medium=RSS&at_campaign=rss",
@@ -430,16 +460,6 @@
    "language": "hi",
    "published": "2026-12-25T09:22:30+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg"
-  },
-  {
-   "title": "लादेन आणि शीख समुदायाबाबतच्या वक्तव्यामुळं कॅनडातील भारताचे उच्चायुक्त वादात, असं आहे प्रकरण",
-   "summary": "कॅनडातील भारताचे उच्चायुक्त दिनेश पटनायक यांनी शीख समुदायाच्या पेहरावाचा संदर्भ देताना ओसामा बिन लादेनचा उल्लेख केल्यामुळे वाद निर्माण झाला आहे.",
-   "link": "https://www.bbc.com/marathi/articles/cw622jym3qjzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Marathi",
-   "category": "Marathi",
-   "language": "mr",
-   "published": "2026-12-25T07:05:09+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b72/live/60870430-000e-11f2-9625-7f4c074f6d4a.jpg"
   },
   {
    "title": "स्काऊट ओपी : बिग बॉस शोमध्ये किंवा बाहेर आल्यानंतरही यामुळं होत आहे गेमरची चर्चा",
@@ -602,6 +622,16 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d969/live/4ce70940-ff67-11f1-9898-dd7b9c3a0ba8.jpg"
   },
   {
+   "title": "Explained: How SEBI’s WhatsApp scam alert protects your investments and bank account",
+   "summary": "SEBI and WhatsApp introduced Scam Alert, which warns users about fraudulent messages from unknown senders. The optional feature pauses chats, showing sender location details and shared groups before users respond. Users...",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/explained-sebis-scam-alert-on-whatsapp-how-it-aims-to-protect-your-stock-investments-and-bank-account/articleshow/137007906.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-24T08:04:21+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137007987,imgsize-140218.cms"
+  },
+  {
    "title": "U.S. and China agree to extend their trade truce for 6 months",
    "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles...",
    "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
@@ -712,16 +742,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg"
   },
   {
-   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea,...",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-23T13:35:13+00:00",
-   "image": "https://i.guim.co.uk/img/media/9505c3bfe7b51cd08f87bf89dfa53ff03eba4388/444_0_2123_1700/master/2123.jpg?width=140&quality=85&auto=format&fit=max&s=31323120b142784a54191501ae11f828"
-  },
-  {
    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
@@ -795,8 +815,8 @@
    "title": "Why TV prices are beating inflation",
    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Business",
+   "source": "BBC Technology",
+   "category": "Technology",
    "language": "en",
    "published": "2026-12-23T00:01:37+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg"
@@ -1052,16 +1072,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "India mine blast toll rises to 42 as search for missing workers continues",
-   "summary": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
-   "link": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-18T06:13:25+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d387/live/72435fa0-faa2-11f1-adf2-2fe89d6085c8.jpg"
-  },
-  {
    "title": "पंतप्रधान नरेंद्र मोदींनी उद्घाटन केलेल्या सोलापूरच्या घरांकडे विडी कामगारांनी पाठ का फिरवली?",
    "summary": "विडी कामगार, यंत्रमाग कामगार, बांधकाम मजूर अशा 122 असंघटित क्षेत्रांत काम करणाऱ्या कुटुंबांसाठी सोलापुरात सुमारे 1,800 कोटी रुपये खर्च करून 365 एकर परिसरात 30000 घरं बांधण्यात आली.",
    "link": "https://www.bbc.com/marathi/articles/c3j4rre2k9z4o?at_medium=RSS&at_campaign=rss",
@@ -1140,16 +1150,6 @@
    "language": "mr",
    "published": "2026-12-06T15:47:11+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f50/live/e63f6ae0-f18b-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "Tech Life",
-   "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "category": "Technology",
-   "language": "en",
-   "published": "2026-12-01T20:30:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg"
   }
  ]
 }
