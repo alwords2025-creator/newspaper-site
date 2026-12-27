@@ -1,15 +1,215 @@
 {
- "updated": "2026-12-27T16:27:52.572948+00:00",
+ "updated": "2026-12-27T20:53:26.063653+00:00",
  "stories": [
   {
-   "title": "अखिलेश यादव के आरोपों पर चुनाव आयोग ने दिया जवाब",
-   "summary": "अखिलेश यादव ने आरोप लगाया कि ये कंपनियां बीजेपी, बीजेपी सरकार और मुख्य निर्वाचन अधिकारी के लिए काम करती रही हैं.",
+   "title": "शेख़ हसीना की बांग्लादेश वापसी पर तस्लीमा नसरीन ने क्या कहा?",
+   "summary": "तस्लीमा ने लिखा, \"मैं शेख़ हसीना के देश लौटने के अधिकार का समर्थन करती हूं. उनकी सरकार के दौरान मेरे साथ हुआ अन्याय उनके साथ अन्याय करने का आधार नहीं बन सकता.\"",
    "link": "https://www.bbc.co.uk/hindi/live/cqwyyx44x3xdt?at_medium=RSS&at_campaign=rss",
    "source": "BBC Hindi",
    "category": "Hindi",
    "language": "hi",
-   "published": "2026-12-27T16:27:52.222552+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfc/live/8b2f8920-020f-11f2-8da9-0d258fad57f6.jpg"
+   "published": "2026-12-27T20:53:25.886453+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005a/live/dff048c0-0212-11f2-8da9-0d258fad57f6.jpg"
+  },
+  {
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T20:52:19+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Canadian landlord missed deposit deadline; court upholds double repayment",
+   "summary": "A Prince Edward Island landlord missed the deadline to return or claim tenants’ deposit after accepting their June mid-month departure and half-month rent. She failed to take action within 15 days of the tenancy ending....",
+   "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-landlord-thanked-tenants-who-texted-that-they-were-leaving-early-and-took-half-a-months-rent-judges-have-upheld-a-ruling-that-this-started-a-15-day-deposit-deadline-and-missing-it-meant-paying-back-double/articleshow/137074998.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T20:29:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137075062,imgsize-1814351.cms"
+  },
+  {
+   "title": "Indian-origin woman managed restaurant at 17; now OpenAI is her events client",
+   "summary": "At 17, Khandheria began managing a restaurant, overseeing employees and rent and payroll costs. She later ran Ditas in Sausalito, where private gatherings introduced her to event planning. Her first Anthropic event was...",
+   "link": "https://timesofindia.indiatimes.com/world/us/meet-nikita-khandheria-the-indian-origin-entrepreneur-who-began-managing-a-restaurant-at-17-her-san-francisco-events-business-now-counts-openai-and-anthropic-as-clients-and-handles-budgets-of-up-to-2-5-million/articleshow/137074714.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T20:27:00+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137074788,imgsize-458075.cms"
+  },
+  {
+   "title": "Iran link in Kochi synagogue arson probe? Crypto trail leads to Qom city",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/india/kochi-synagogue-arson-trail-leads-to-iran/articleshow/137091091.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T20:23:41+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137091127,imgsize-354640.cms"
+  },
+  {
+   "title": "'Lackadaisical attitude': SC warns states of contempt for failing war on trafficking",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/india/sc-warns-states-of-contempt-for-failing-war-on-trafficking/articleshow/137091056.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T20:14:23+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137091070,imgsize-255722.cms"
+  },
+  {
+   "title": "Two police motorcyclists seriously injured in M40 crash",
+   "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T19:55:12+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/973e/live/c6070a80-020c-11f2-8da9-0d258fad57f6.png"
+  },
+  {
+   "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+   "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensionsThe Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation grows that the Trump...",
+   "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T19:52:14+00:00",
+   "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1"
+  },
+  {
+   "title": "‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliament",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/india/legally-untenable-hc-sets-aside-order-allowing-jailed-mp-amritpal-to-attend-parliament/articleshow/137090761.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T19:28:14+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137090766,imgsize-93254.cms"
+  },
+  {
+   "title": "Tributes to men killed in Christmas Day house fire",
+   "summary": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
+   "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T19:27:49+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63d3/live/602c88c0-022a-11f2-9eef-01f5550737bf.jpg"
+  },
+  {
+   "title": "TDB president K Jayakumar dies after collapsing on Sabarimala trek",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/india/tdb-president-k-jayakumar-dies-after-collapsing-on-sabarimala-trek/articleshow/137090602.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T19:17:16+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137090649,imgsize-98612.cms"
+  },
+  {
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T19:16:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg"
+  },
+  {
+   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+   "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T19:07:14+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Missing year-end chill? Wet, mild weather may persist in north",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/india/missing-year-end-chill-wet-mild-weather-may-persist-in-north/articleshow/137090299.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T18:52:20+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137090331,imgsize-19864.cms"
+  },
+  {
+   "title": "Hasina's Bangladesh return row: Normalisation of ties with Dhaka a priority for Delhi",
+   "summary": "",
+   "link": "https://timesofindia.indiatimes.com/india/hasinas-bangladesh-return-row-normalisation-of-ties-with-dhaka-a-priority-for-delhi/articleshow/137089942.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T18:36:02+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137090022,imgsize-1825260.cms"
+  },
+  {
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T18:18:37+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T17:51:10+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+  },
+  {
+   "title": "US northeast braces for another powerful winter storm",
+   "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+   "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T17:48:06+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg"
+  },
+  {
+   "title": "‘Will AI leave people better off?’ Microsoft CEO Satya Nadella questions tech boom",
+   "summary": "Microsoft CEO Satya Nadella has admitted he sometimes wonders if artificial intelligence will leave people better off, even as the AI boom feels like it is handing out superpowers. In a new essay on X, he warned that...",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-has-a-confession-about-the-ai-boom-says-while-often-the-scaling-laws-feel-like-theyre-handing-us-superpowers-i-sometimes-catch-myself-wondering-whether-/articleshow/137088168.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T17:27:38+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137088226,imgsize-44292.cms"
+  },
+  {
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "summary": "Thousands tried to pass through small entrances at venue in YaoundéAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the...",
+   "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "source": "The Guardian",
+   "category": "Top",
+   "language": "en",
+   "published": "2026-12-27T16:48:23+00:00",
+   "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96"
+  },
+  {
+   "title": "Bangladesh return: Sheikh Hasina to be escorted by hundreds from Kolkata to Benapole",
+   "summary": "Sheikh Hasina’s proposed return to Bangladesh through Petrapole-Benapole has prompted security measures and political tensions. The Awami League says supporters will accompany her, while Indian authorities have not...",
+   "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-to-be-escorted-by-hundreds-of-supporters-from-kolkata-to-benapole-police-officer-shot-dead-in-bangladesh-top-developments/articleshow/137086360.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T16:47:06+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137086798,imgsize-1747971.cms"
   },
   {
    "title": "हिंदू म्हणून जन्म, नंतर इस्लामचा स्वीकार; मुंबई प्रांताच्या गव्हर्नरने ज्यांच्या शौर्याचा गौरव केला ते मरुदनायगम कोण होते?",
@@ -22,24 +222,24 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5095/live/983f0110-0203-11f2-b462-6bbda1ac84cb.png"
   },
   {
-   "title": "Two police motorcyclists seriously injured in M40 crash",
-   "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Business",
    "language": "en",
-   "published": "2026-12-27T16:16:47+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/973e/live/c6070a80-020c-11f2-8da9-0d258fad57f6.png"
+   "published": "2026-12-27T16:09:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
   },
   {
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "title": "Atkinson keeps England alive in gripping Test",
+   "summary": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "category": "Top",
    "language": "en",
-   "published": "2026-12-27T16:00:48+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+   "published": "2026-12-27T15:54:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61fc/live/d4940440-020c-11f2-8da9-0d258fad57f6.jpg"
   },
   {
    "title": "क्लैट 2027 विवाद: लॉ यूनिवर्सिटी में दाख़िले की इस परीक्षा पर हर साल क्यों उठते हैं सवाल, अदालतों तक पहुंचता है मामला",
@@ -52,7 +252,7 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc37/live/6fd260e0-014b-11f2-b31d-41f86b6a9378.jpg"
   },
   {
-   "title": "Ruth Jones vows Gavin and Stacey will not return to screens",
+   "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
    "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
    "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -60,26 +260,6 @@
    "language": "en",
    "published": "2026-12-27T15:45:04+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e1a/live/0f47d400-01e9-11f2-b488-ff1f5519e1dd.png"
-  },
-  {
-   "title": "PM Modi asks states to frame district-level strategies to tap FTA opportunities",
-   "summary": "Modi urged states to develop district-level export strategies, pursue new markets and target one trillion dollars. He also asked each state to raise one tourism destination to international standards, using India's...",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/pm-modi-asks-states-to-frame-district-level-strategies-to-tap-fta-opportunities/articleshow/137085639.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T15:31:04+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137085674,imgsize-26910.cms"
-  },
-  {
-   "title": "Florida tenant disputed $1,995 rent debt with receipts; court reverses eviction",
-   "summary": "A Florida appeals court overturned Andrew Calore’s eviction judgment after he challenged his landlord’s claim of unpaid rent. Calore said he had paid November rent and offered money-order receipts and text messages as...",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-florida-landlord-said-a-tenant-owed-1995-in-rent-the-tenant-denied-it-and-filed-money-order-receipts-and-text-messages-within-hours-but-a-judge-ordered-his-eviction-and-appeals-judges-have-now-reversed-it/articleshow/137085611.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T15:29:06+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137085657,imgsize-1532337.cms"
   },
   {
    "title": "'पार्टनर परफेक्ट हवा', पण स्वतःचं काय? जाणून घ्या आपण रिलेशनशिपसाठी रेडी आहोत का",
@@ -112,66 +292,6 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8f8/live/e9fda270-f87d-11f1-9aef-8f395e25563d.jpg"
   },
   {
-   "title": "Congress seals alliance with GFP, RGP for 2027 Goa Assembly elections",
-   "summary": "Congress has finalised an alliance with Goa Forward Party and Revolutionary Goans Party for the 2027 Goa Assembly elections. The parties agreed to work together under Congress leadership, and said seat-sharing numbers...",
-   "link": "https://timesofindia.indiatimes.com/india/congress-seals-alliance-with-gfp-rgp-for-2027-goa-assembly-elections/articleshow/137084614.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T15:00:55+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137084716,imgsize-125558.cms"
-  },
-  {
-   "title": "Panic, yells, ambulances: Over 20 dead in stampede at Cameroon concert",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/world/rest-of-world/panic-yells-ambulances-over-20-dead-in-stampede-at-cameroon-concert-videos-show-crowd-surge/articleshow/137084815.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T14:57:38+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137084877,imgsize-154590.cms"
-  },
-  {
-   "title": "Sooryavanshi goes on six-hitting spree, equals T20I record with powerplay assault",
-   "summary": "Sooryavanshi opened the innings alongside Abhishek Sharma but did not wait for his partner to face a delivery before taking on the Sri Lankan bowlers.",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-goes-on-six-hitting-spree-equals-t20i-record-with-powerplay-assault/articleshow/137084606.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T14:50:40+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137084738,imgsize-95603.cms"
-  },
-  {
-   "title": "Centuries-old Caribbean method turns kitchen scraps into a thriving garden",
-   "summary": "Originating with the Indigenous Taíno people of the Caribbean, the conuco gardening method uses decomposing kitchen scraps, fallen leaves and yard waste to nourish plants naturally. Gardener Rene Ramos continues the...",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-centuries-old-caribbean-gardening-method-turns-kitchen-scraps-and-yard-waste-into-a-thriving-backyard-garden-using-the-taino-conuco-technique-to-grow-food-with-minimal-effort/articleshow/137084620.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T14:48:57+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137084719,imgsize-112327.cms"
-  },
-  {
-   "title": "Virginia siblings' $12.3m property dispute; court revives case against lawyer",
-   "summary": "A Virginia appeals court revived claims against lawyer Conway Sheild and his firm over family property arrangements. The sisters alleged he omitted safeguards and failed to explain the agreements’ global-sale...",
-   "link": "https://timesofindia.indiatimes.com/world/us/three-virginia-siblings-put-family-properties-valued-at-12-3-million-into-a-company-run-by-the-partner-of-one-siblings-daughter-after-he-died-his-son-took-over-and-judges-have-now-revived-their-case-against-a-lawyer/articleshow/137084724.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T14:47:01+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137084761,imgsize-1677767.cms"
-  },
-  {
-   "title": "Datacentre developers race for permits and tax breaks as Democrats eye stricter rules",
-   "summary": "Officials in Texas, Ohio, Alabama and Georgia approved datacentre permits and incentives before successors arrived. The approvals covered SpaceX’s Texas power project, Lambda’s Alabama campus and OpenAI’s Georgia...",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/developers-across-four-states-texas-ohio-alabama-and-georgia-are-racing-for-datacentre-permits-and-tax-breaks-before-democratic-politicians-can-tighten-the-rules-in-january/articleshow/137084074.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T14:22:38+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137084158,imgsize-10127463.cms"
-  },
-  {
    "title": "बँक ऑफ महाराष्ट्रवर सायबर हल्ल्याप्रकरणी पुण्यातून पती-पत्नीला अटक, पोलिसांनी काय सांगितलं?",
    "summary": "सायबर हल्लेखोरांनी बँक ऑफ महाराष्ट्रच्या 3 कॉर्पोरेट बँक खात्यातून एकूण 1113 ट्रान्झॅक्शनद्वारे 57 विविध बँक खात्यांमध्ये एकूण 92 कोटी 54 लाख 71 हजार 502 रुपये वळवले. हे करणाऱ्या आरोपी व बँक खातेधारकांचा शोध घेण्यात येत...",
    "link": "https://www.bbc.com/marathi/articles/cmr440x61663o?at_medium=RSS&at_campaign=rss",
@@ -190,66 +310,6 @@
    "language": "hi",
    "published": "2026-12-27T14:02:30+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eff5/live/e9a9e0f0-01f0-11f2-9f59-8dcd9aae90d1.jpg"
-  },
-  {
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-27T14:00:47+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg"
-  },
-  {
-   "title": "Beyond the passport: How biometric checks are changing travel for Indians",
-   "summary": "Biometrics, electronic travel authorisations and automated immigration systems are transforming international travel. For Indian travellers and businesses, the changes promise greater efficiency but also bring new...",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/digital-borders-explained-how-biometric-checks-are-changing-international-travel-for-indians/articleshow/137081909.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T13:53:50+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137083734,imgsize-571607.cms"
-  },
-  {
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-   "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-27T13:34:38+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "New video shows hundreds surrounding Kohli's car during family trip - Watch",
-   "summary": "The video shows hundreds of fans surrounding Kohli's car",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/new-video-shows-hundreds-surrounding-virat-kohlis-car-during-family-trip-to-kabini-watch/articleshow/137082611.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T13:24:08+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137082910,imgsize-124309.cms"
-  },
-  {
-   "title": "'Millions heading to Benapole to welcome Sheikh Hasina': US Awami League chief",
-   "summary": "",
-   "link": "https://timesofindia.indiatimes.com/world/south-asia/millions-heading-to-benapole-to-welcome-sheikh-hasina-us-awami-league-chief/articleshow/137082960.cms",
-   "source": "Times of India",
-   "category": "India",
-   "language": "en",
-   "published": "2026-12-27T13:18:19+00:00",
-   "image": "https://static.toiimg.com/photo/msid-137083032,imgsize-187724.cms"
-  },
-  {
-   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-27T12:53:59+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
   },
   {
    "title": "'दमदाटी करतात, जीवे मारण्याच्या धमक्या देतात', अलिबागमधील जमिनीवरून नार्वेकर-आदिवासी संघर्ष सुरूच",
@@ -342,6 +402,26 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a2a5/live/0d46a010-01d9-11f2-b488-ff1f5519e1dd.jpg"
   },
   {
+   "title": "Yearender 2026: Top 10 political winners and losers - and don't forget the cockroaches",
+   "summary": "In 2026, the BJP won Bengal, Vijay entered Tamil Nadu government, and Congress took power in Kerala. Congress also lost ground in Assam and Bengal, while Rahul Gandhi faced disputes with opposition allies. Mamata...",
+   "link": "https://timesofindia.indiatimes.com/india/yearender-2026-top-10-political-winners-and-losers-and-dont-forget-the-cockroaches/articleshow/137078020.cms",
+   "source": "Times of India",
+   "category": "India",
+   "language": "en",
+   "published": "2026-12-27T08:49:04+00:00",
+   "image": "https://static.toiimg.com/photo/msid-137078438,imgsize-148768.cms"
+  },
+  {
+   "title": "Record rush to court before no-fault evictions ended",
+   "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Business",
+   "language": "en",
+   "published": "2026-12-27T08:03:38+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg"
+  },
+  {
    "title": "एक और बैंक ने रोकी ऑनलाइन सर्विस,बैंकों पर साइबर हमलों के बढ़ते ख़तरों के बीच कैसे बचाव करें ग्राहक",
    "summary": "भारत के कई बैंकों पर हाल के दिनों में साइबर हमलों की ख़बरें सामने आई हैं. कुछ दिन पहले ही बैंक ऑफ़ इंडिया ने अपनी इंटरनेट बैंकिंग सेवाओं को अस्थायी तौर पर निलंबित कर दिया था. इससे पहले बैंक ऑफ़ महाराष्ट्र से 92 करोड़...",
    "link": "https://www.bbc.com/hindi/articles/crjwwl63wx9yo?at_medium=RSS&at_campaign=rss",
@@ -350,36 +430,6 @@
    "language": "hi",
    "published": "2026-12-27T07:42:47+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7150/live/120fa990-01c8-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "title": "Deluxe albums are keeping us hooked - for better or worse",
-   "summary": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-27T07:36:04+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/59f9/live/ad4bf430-01d3-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
-   "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-27T06:23:46+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg"
-  },
-  {
-   "title": "England faces more water restrictions this summer unless heavy rain falls",
-   "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-27T05:08:33+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "पश्चिम बंगालः ट्रक ड्राइवर के कथित एनकाउंटर का मामला पहुंचा हाई कोर्ट, पत्नी ने लगाए गंभीर आरोप",
@@ -420,16 +470,6 @@
    "language": "en",
    "published": "2026-12-26T23:51:05+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2baf/live/f8953610-01ea-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Korean food is having a global moment but is struggling at home",
-   "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-   "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-26T23:05:52+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
   },
   {
    "title": "Boxing Day sales footfall down 11% year on year",
@@ -642,16 +682,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg"
   },
   {
-   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blockedOne miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days...",
-   "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-24T15:23:55+00:00",
-   "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640"
-  },
-  {
    "title": "US and China agree to extend trade truce by six months",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -815,8 +845,8 @@
    "title": "Why new US chip controls will be all but impossible to enforce",
    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Business",
+   "source": "BBC Technology",
+   "category": "Technology",
    "language": "en",
    "published": "2026-12-23T09:57:01+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"
@@ -840,16 +870,6 @@
    "language": "en",
    "published": "2026-12-23T06:00:25+00:00",
    "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0"
-  },
-  {
-   "title": "US homeland security orders Somali refugees to leave country or be deported",
-   "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leaveThe Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.Markwayne...",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-   "source": "The Guardian",
-   "category": "Top",
-   "language": "en",
-   "published": "2026-12-23T00:55:17+00:00",
-   "image": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ae9f8fd558f221cba0ef01d83f6a65e7"
   },
   {
    "title": "Why TV prices are beating inflation",
@@ -920,16 +940,6 @@
    "language": "mr",
    "published": "2026-12-22T16:07:46+00:00",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a05/live/f9074d90-fe20-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Business",
-   "language": "en",
-   "published": "2026-12-22T15:02:11+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg"
   },
   {
    "title": "पीएम मोदी ने याद किया संसद में योगी का रोना, बोले- 'उनके आंसू रुक नहीं रहे थे'",
@@ -1130,16 +1140,6 @@
    "language": "en",
    "published": "2026-12-16T00:42:39+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg"
-  },
-  {
-   "title": "Tech Life",
-   "summary": "A music streaming platform is banning fully AI-generated content.",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Technology",
-   "category": "Technology",
-   "language": "en",
-   "published": "2026-12-15T21:00:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg"
   },
   {
    "title": "How India became the world's 'protest capital'",
